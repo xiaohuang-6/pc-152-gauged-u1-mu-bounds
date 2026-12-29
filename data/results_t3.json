@@ -1,0 +1,235 @@
+{
+  "dterm_sum_rules": {
+    "higgs_sum_ratio_exact": "-1/2",
+    "higgs_sum_rule": "delta_D m_Hu^2 + delta_D m_Hd^2 = -(1/2) * M_{Z',S}^2",
+    "optimal_Delta_EW_Dprime_formula": "M_{Z',S}^2 / (m_Z^2 * (1 + tan^2(beta)))",
+    "optimal_minus_qHu_over_qS": "1/(t**2 + 1)",
+    "sbottom_sum_rule_residual": "0",
+    "stau_sum_rule_residual": "0",
+    "stop_sum_rule_residual": "0"
+  },
+  "e6_tension_table": {
+    "N": {
+      "Delta_EW_Dprime_Hd_tb10": "18.0381261849",
+      "Delta_EW_Dprime_Hu": "1202.54174566",
+      "Delta_EW_Dprime_tb10": "1202.54174566",
+      "Delta_EW_mu_lam0p1": "209.699021915",
+      "Delta_EW_mu_lam0p5": "5242.47554787",
+      "delta_D_mHd2_TeV2": "-7.499577650",
+      "delta_D_mHd2_over_M2": "-0.30000000000000",
+      "delta_D_mHu2_TeV2": "-4.999718433",
+      "delta_D_mHu2_over_M2": "-0.20000000000000",
+      "lambda_S_max_Delta100": "0.0690560602517",
+      "lambda_S_max_Delta30": "0.0378235619323",
+      "limit_source": "CMS 2612.24851 Fig. 6 (>5 TeV all E6)",
+      "mZp_S_GeV": "4999.85921473",
+      "mZp_min_GeV": "5000",
+      "max_F_term_mh_boost_GeV_at_Delta30": "0.2374692968",
+      "mu_min_lam0p1_GeV": "933.729102527",
+      "mu_min_lam0p5_GeV": "4668.64551263",
+      "qHd_over_qS": "-0.60000000000000",
+      "qHu_over_qS": "-0.40000000000000",
+      "qS": "0.79056941504209",
+      "sfermion_delta_D_over_M2": {
+        "Dc": "0.200000000000",
+        "Ec": "0.100000000000",
+        "L": "0.200000000000",
+        "Q": "0.100000000000",
+        "Uc": "0.100000000000"
+      },
+      "sfermion_m0_tachyon_floor_GeV": {
+        "Dc": "0",
+        "Ec": "0",
+        "L": "0",
+        "Q": "0",
+        "Uc": "0"
+      },
+      "vS_min_GeV": "13204.9236038"
+    },
+    "S": {
+      "Delta_EW_Dprime_Hd_tb10": "42.0908977145",
+      "Delta_EW_Dprime_Hu": "1202.59707756",
+      "Delta_EW_Dprime_tb10": "1202.59707756",
+      "Delta_EW_mu_lam0p1": "1258.25202408",
+      "Delta_EW_mu_lam0p5": "31456.3006021",
+      "delta_D_mHd2_TeV2": "-17.49981969",
+      "delta_D_mHd2_over_M2": "-0.70000000000000",
+      "delta_D_mHu2_TeV2": "4.999948483",
+      "delta_D_mHu2_over_M2": "0.20000000000000",
+      "lambda_S_max_Delta100": "0.0281913699743",
+      "lambda_S_max_Delta30": "0.0154410492619",
+      "limit_source": "CMS 2612.24851 Fig. 6 (>5 TeV all E6)",
+      "mZp_S_GeV": "4999.97424130",
+      "mZp_min_GeV": "5000",
+      "max_F_term_mh_boost_GeV_at_Delta30": "0.03961932012",
+      "mu_min_lam0p1_GeV": "2287.21247749",
+      "mu_min_lam0p5_GeV": "11436.0623874",
+      "qHd_over_qS": "-1.4000000000000",
+      "qHu_over_qS": "0.40000000000000",
+      "qS": "0.32274861218395",
+      "sfermion_delta_D_over_M2": {
+        "Dc": "0.800000000000",
+        "Ec": "-0.100000000000",
+        "L": "0.800000000000",
+        "Q": "-0.100000000000",
+        "Uc": "-0.100000000000"
+      },
+      "sfermion_m0_tachyon_floor_GeV": {
+        "Dc": "0",
+        "Ec": "1581.13068447",
+        "L": "0",
+        "Q": "1581.13068447",
+        "Uc": "1581.13068447"
+      },
+      "vS_min_GeV": "32346.0690569"
+    },
+    "eta": {
+      "Delta_EW_Dprime_Hd_tb10": "6.01216368846",
+      "Delta_EW_Dprime_Hu": "2404.86547538",
+      "Delta_EW_Dprime_tb10": "2404.86547538",
+      "Delta_EW_mu_lam0p1": "314.520019685",
+      "Delta_EW_mu_lam0p5": "7863.00049213",
+      "delta_D_mHd2_TeV2": "-2.499632610",
+      "delta_D_mHd2_over_M2": "-0.10000000000000",
+      "delta_D_mHu2_TeV2": "-9.998530438",
+      "delta_D_mHu2_over_M2": "-0.40000000000000",
+      "lambda_S_max_Delta100": "0.0563865928109",
+      "lambda_S_max_Delta30": "0.0308842088234",
+      "limit_source": "CMS 2612.24851 Fig. 6 (>5 TeV all E6)",
+      "mZp_S_GeV": "4999.63259604",
+      "mZp_min_GeV": "5000",
+      "max_F_term_mh_boost_GeV_at_Delta30": "0.1583958036",
+      "mu_min_lam0p1_GeV": "1143.52809681",
+      "mu_min_lam0p5_GeV": "5717.64048406",
+      "qHd_over_qS": "-0.20000000000000",
+      "qHu_over_qS": "-0.80000000000000",
+      "qS": "-0.64549722436790",
+      "sfermion_delta_D_over_M2": {
+        "Dc": "-0.100000000000",
+        "Ec": "0.200000000000",
+        "L": "-0.100000000000",
+        "Q": "0.200000000000",
+        "Uc": "0.200000000000"
+      },
+      "sfermion_m0_tachyon_floor_GeV": {
+        "Dc": "1581.02264675",
+        "Ec": "0",
+        "L": "1581.02264675",
+        "Q": "0",
+        "Uc": "0"
+      },
+      "vS_min_GeV": "16171.9294347"
+    },
+    "psi": {
+      "Delta_EW_Dprime_Hd_tb10": "15.6385424928",
+      "Delta_EW_Dprime_Hu": "1563.85424928",
+      "Delta_EW_Dprime_tb10": "1563.85424928",
+      "Delta_EW_mu_lam0p1": "204.528475419",
+      "Delta_EW_mu_lam0p5": "5113.21188548",
+      "delta_D_mHd2_TeV2": "-6.501920574",
+      "delta_D_mHd2_over_M2": "-0.25000000000000",
+      "delta_D_mHu2_TeV2": "-6.501920574",
+      "delta_D_mHu2_over_M2": "-0.25000000000000",
+      "lambda_S_max_Delta100": "0.0699234920800",
+      "lambda_S_max_Delta30": "0.0382986739117",
+      "limit_source": "CMS 2612.24851 Table 2 (obs 95% CL)",
+      "mZp_S_GeV": "5099.77276908",
+      "mZp_min_GeV": "5100",
+      "max_F_term_mh_boost_GeV_at_Delta30": "0.2434646049",
+      "mu_min_lam0p1_GeV": "922.145780263",
+      "mu_min_lam0p5_GeV": "4610.72890132",
+      "qHd_over_qS": "-0.50000000000000",
+      "qHu_over_qS": "-0.50000000000000",
+      "qS": "0.81649658092773",
+      "sfermion_delta_D_over_M2": {
+        "Dc": "0.125000000000",
+        "Ec": "0.125000000000",
+        "L": "0.125000000000",
+        "Q": "0.125000000000",
+        "Uc": "0.125000000000"
+      },
+      "sfermion_m0_tachyon_floor_GeV": {
+        "Dc": "0",
+        "Ec": "0",
+        "L": "0",
+        "Q": "0",
+        "Uc": "0"
+      },
+      "vS_min_GeV": "13041.1106893"
+    }
+  },
+  "inputs": {
+    "g1_5p1TeV_mssm_1loop": "0.478940842769",
+    "g1_mz": "0.461468507788",
+    "mZ_GeV": "91.18800000",
+    "v_GeV": "246.2196500"
+  },
+  "lambda_S_1loop_RG_ceiling": {
+    "E6SSM_3x27_Hprime_N": {
+      "1.5": "0.767559",
+      "10": "0.864169",
+      "2": "0.817219",
+      "3": "0.845770",
+      "30": "0.865708",
+      "5": "0.858887"
+    },
+    "E6_3x27_psi": {
+      "1.5": "0.746760",
+      "10": "0.843804",
+      "2": "0.796760",
+      "3": "0.825389",
+      "30": "0.845343",
+      "5": "0.838519"
+    },
+    "MSSM_plus_S_g0": {
+      "1.5": "0.000000",
+      "10": "0.720432",
+      "2": "0.630445",
+      "3": "0.689949",
+      "30": "0.722821",
+      "5": "0.712064"
+    },
+    "UMSSM_psi_minimal": {
+      "1.5": "0.241899",
+      "10": "0.760224",
+      "2": "0.672913",
+      "3": "0.730183",
+      "30": "0.762591",
+      "5": "0.751945"
+    }
+  },
+  "optimal_Dterm_floor_at_5p1TeV": {
+    "10": {
+      "implied_mHd_soft_min_GeV": "3588.347478",
+      "min_Delta_EW_Dprime": "30.97017057",
+      "optimal_qHu_over_qS": "-0.009900990099"
+    },
+    "2": {
+      "implied_mHd_soft_min_GeV": "3225.523213",
+      "min_Delta_EW_Dprime": "625.5974456",
+      "optimal_qHu_over_qS": "-0.2000000000"
+    },
+    "20": {
+      "implied_mHd_soft_min_GeV": "3601.745213",
+      "min_Delta_EW_Dprime": "7.800466902",
+      "optimal_qHu_over_qS": "-0.002493765586"
+    },
+    "30": {
+      "implied_mHd_soft_min_GeV": "3604.242783",
+      "min_Delta_EW_Dprime": "3.471683938",
+      "optimal_qHu_over_qS": "-0.001109877913"
+    },
+    "5": {
+      "implied_mHd_soft_min_GeV": "3536.213751",
+      "min_Delta_EW_Dprime": "120.3072011",
+      "optimal_qHu_over_qS": "-0.03846153846"
+    },
+    "50": {
+      "implied_mHd_soft_min_GeV": "3605.523551",
+      "min_Delta_EW_Dprime": "1.250694613",
+      "optimal_qHu_over_qS": "-0.0003998400640"
+    }
+  },
+  "theorem": "T3",
+  "title": "Naturalness-collider-perturbativity tension theorem under Dec 2026 LHC Run 3+2 Z' bounds"
+}

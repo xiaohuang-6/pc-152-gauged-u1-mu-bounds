@@ -1,0 +1,184 @@
+{
+  "audit_title": "Dynamic primary-source printed-PDF audit for PC-152 (gauged U(1)' mu problem)",
+  "checked_by_calculation": [
+    {
+      "claim_checked": "m_{Z2}^2 and Delta_Z^2 expressions with tan(beta) = v_u/v_d",
+      "computed_value": "exact |theta_ZZ'| = 4.229916e-03, swapped-trig |theta_ZZ'| = 6.297055e-03",
+      "finding": "Eq. (8) omits squares on Q'_{Hu,mixed}, Q'_{Hd,mixed} and swaps cos^2(beta) <-> sin^2(beta); Eq. (9) swaps cos^2(beta) <-> sin^2(beta) (giving a factor of 1.49x discrepancy at tan(beta)=10, chi=0.01, M_Z'=1 TeV, and flipped sign convention).",
+      "flagged": true,
+      "id": "AUD-01",
+      "relative_ratio": 1.488695,
+      "source": "arXiv:0803.0765v1 (Cohen & Pierce, Phys. Rev. D 78, 055012, 2008), p. 4, Eqs. (8)-(9)"
+    },
+    {
+      "claim_checked": "Benchmark Z' mass scale and implied D-term fine-tuning multiplier",
+      "computed_value": "M_Z' ratio = 5.10x; D-term tuning multiplier (M_new/M_old)^2 = 26.01x",
+      "finding": "LHC Run 2+3 dilepton bounds push M_Z' from the 2008 1 TeV benchmark to >= 5.1 TeV (5.1x higher mass, 26.0x larger irreducible D-term shift delta_D m_Hu^2 + delta_D m_Hd^2 = -M_Z'^2/2).",
+      "flagged": true,
+      "id": "AUD-02",
+      "relative_ratio": 26.01,
+      "source": "arXiv:0803.0765v1 (p. 4, M_Z'=1 TeV) vs arXiv:2612.24851v1 (Table 2, Z'_psi >= 5.1 TeV) & arXiv:2607.28334v1 (Table 3, Z'_chi >= 5.1 TeV)"
+    },
+    {
+      "claim_checked": "E6 (chi, psi, eta, S, N) SM-only LO NWA parameters B(ee), c_u, c_d, c_u/c_d, Gamma/M",
+      "computed_value": "max rel err: B_ee=0.0101, c_u=0.0126, c_d=0.0026, Gamma/M=0.0071",
+      "finding": "All 5 E6 benchmark rows match exact SM-only LO formula with g'=g_1(M_Z) within <= 2% rounding (note: PDF text extraction dropped superscripts on Table 1; values verified visually on rendered page 4 PNG).",
+      "flagged": false,
+      "id": "AUD-03",
+      "relative_ratio": 1.012587,
+      "source": "arXiv:2612.24851v1 (CMS-EXO-25-021, CERN-EP-2026-295, 16 Dec 2026), p. 4, Table 1"
+    },
+    {
+      "claim_checked": "SU(2)^2 U(1)_X anomaly term ng*(q+u+l+e) and Landau ceiling 8*pi^2/ln(M_GUT/M_Z) = 2.4",
+      "computed_value": "per-gen A2 diff (true - Eq.15) = -3*d - e - 3*hd + hu; 8*pi^2/ln(2e16/91.188) = 2.3911",
+      "finding": "Eq. (15) prints ng*(q+u+l+e) (which equals -ng*(hu+hd)), differing from the true SU(2)^2 trace ng*(3q+l) by ng*(-3d-e-3hd+hu) for non-SU(5) charges; for SU(5)-compatible charges both coincide (= ng*(3q+l)), so their Eq. (18) and universal-SU(5) no-go remain valid. Landau constant matches 2.39 vs 2.4.",
+      "flagged": true,
+      "id": "AUD-04",
+      "relative_ratio": 0.996278,
+      "source": "arXiv:hep-ph/0512019v1 (Morrissey & Wells, Phys. Rev. D 74, 015008, 2006), p. 5, Eqs. (14)-(15)"
+    },
+    {
+      "claim_checked": "Charge assignment (2*sqrt(10))*Q' = (1,1,2,2,1,-2,-3,5) Yukawas & anomaly matching",
+      "computed_value": "MSSM (2A3,2A2,6A1) = [15, 10, 60]; cancelled by 3(P,Pc)+2(Hu',Hd')",
+      "finding": "Matches exact E6 U(1)_N (tan theta_E = sqrt(15), Q'_{N^c} = 0), forbids bare mu and dim-5 proton decay (Q'=5), and leaves exact anomaly cancellation under 3*(27) + (H_u', H_d').",
+      "flagged": false,
+      "id": "AUD-05",
+      "relative_ratio": 1.0,
+      "source": "arXiv:1902.10748v1 (Bae, Baer, Barger, Sengupta, 2019), p. 11, Table 3 (CDEEL)"
+    },
+    {
+      "claim_checked": "HPT charges (Hu:25, Hd:-31, Q:0, Uc:-25, Dc:31, L:2, Ec:29, S:3): S^2 Hu Hd and 'bRPV term L H_u is allowed'",
+      "computed_value": "Q'(S^2 Hu Hd) = 0; Q'(L Hu) = 27",
+      "finding": "Q'(S^2 Hu Hd) = 0 (dim-4 Kim-Nilles mu term) and Q'(dim-3/4 RPV, dim-5 proton decay) != 0, but bare renormalizable L H_u has Q' = +27 != 0 (so bRPV requires higher-dimension singlet insertion S^{*9} L H_u / M_P^9, consistent with 'at the right magnitude' suppression).",
+      "flagged": true,
+      "id": "AUD-06",
+      "relative_ratio": 27.0,
+      "source": "arXiv:1902.10748v1, p. 12, Table 4 & text (citing Hundi-Pakvasa-Tata, arXiv:0903.1631)"
+    },
+    {
+      "claim_checked": "sMSSM Model I (2030 GeV, alpha=3.8e-3) and Model II (2100 GeV, alpha=4.7e-3) viability under 2026 limits",
+      "computed_value": "Reproduced Model I: M_Z'=2028.7 GeV, |alpha|=3.822e-03; Model II: M_Z'=2095.7 GeV, |alpha|=4.761e-03",
+      "finding": "Exact matrix reproduction matches Table 1 within <0.2% (2029 vs 2030 GeV, 3.8e-3 vs 3.8e-3), and confirms both 2002 benchmark points are excluded by PDG EWPO (|alpha|<~1e-3) and Dec 2026 LHC Run 3+2 (M_Z' >= 5.1 TeV); rescaled D-flat Model I (s_i~3.3 TeV) survives both.",
+      "flagged": true,
+      "id": "AUD-07",
+      "relative_ratio": 0.99936,
+      "source": "arXiv:hep-ph/0205001v1 (Erler, Langacker, Li, Phys. Rev. D 66, 015002, 2002), p. 9, Table 1"
+    },
+    {
+      "claim_checked": "Naive tree-level UMSSM Higgs upper bound m_Z^2 c_{2b}^2 + (1/2)lam^2 v^2 s_{2b}^2 + g'^2 v^2 (qHd c_b^2 + qHu s_b^2)^2 vs exact 3x3 diagonalization at v_S=20 TeV, mu=300 GeV, tan(beta)=2",
+      "computed_value": "exact excess over MSSM tree = -3.9889 GeV vs naive BLLS excess = 18.2250 GeV (overstatement = 22.2139 GeV)",
+      "finding": "Singlet-Higgs mixing in the exact 3x3 CP-even matrix cancels the U(1)' D-term boost as O(v^2/v_S^2); at v_S=20 TeV (M_Z'~7.8 TeV) the exact eigenvalue lies below MSSM tree while the naive BLLS/MW bound still claims a large D-term boost.",
+      "flagged": true,
+      "id": "AUD-08",
+      "relative_ratio": 5.5689,
+      "source": "arXiv:hep-ph/0603247 (Barger, Langacker, Lee, Shaughnessy, PRD 73, 115010, 2006), Eq. (65) & hep-ph/0512019 Eq. (2)"
+    },
+    {
+      "claim_checked": "Quoted Z'_SSM production cross-section increase at M_Z' = 6 TeV going from sqrt(s) = 13 to 13.6 TeV",
+      "computed_value": "ATLAS = +20%, CMS = +50% (ratio CMS/ATLAS = 2.50x); valence-sea (1-x)^10 heuristic = +44.9%",
+      "finding": "2.5x discrepancy between the two July/December 2026 Run 3 papers' headline quotes for the 13 -> 13.6 TeV Z'_SSM cross-section rise at 6 TeV, traceable to ATLAS using LO Pythia8 + NNPDF2.3lo (Table 1) versus CMS using NLO MadGraph5_aMC@NLO + NNPDF4.0 (high-x antiquark sea sensitivity at x ~ 0.44).",
+      "flagged": true,
+      "id": "AUD-09",
+      "relative_ratio": 2.5,
+      "source": "arXiv:2607.28334v1 (ATLAS, p. 3: 'rises by 20%', NNPDF2.3lo LO) vs arXiv:2612.24851v1 (CMS, p. 2: 'approximately 50%', NNPDF4.0 NLO)"
+    },
+    {
+      "claim_checked": "Consistency of Z'_psi and Z'_SSM combined Run 2+3 limits with integrated luminosity ratio",
+      "computed_value": "Run 3 lumi ratio CMS/ATLAS = 1.72x; Z'_psi: 5.1 vs 4.8 TeV (+0.3 TeV); Z'_SSM: 5.9 vs 5.5 TeV (+0.4 TeV)",
+      "finding": "Monotonic ordering consistent with CMS's 1.72x larger 13.6 TeV dataset (283 vs 165 fb^-1); CMS sets the tighter Z'_psi (5.1 TeV) and Z'_SSM (5.9 TeV) bounds, while ATLAS explicitly quotes Z'_chi (5.1 TeV).",
+      "flagged": false,
+      "id": "AUD-10",
+      "relative_ratio": 1.0625,
+      "source": "arXiv:2612.24851v1 Table 2 vs arXiv:2607.28334v1 Table 3 (Run 2+3 combined 95% CL observed limits)"
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "authors": "J. E. Kim and H. P. Nilles",
+      "ref": "arXiv:hep-ph/9406296v1",
+      "role": "PC-152 card source 1; Eq. (28) general SUGRA mu decomposition",
+      "year": 1994
+    },
+    {
+      "authors": "K. J. Bae, H. Baer, V. Barger, D. Sengupta",
+      "ref": "arXiv:1902.10748v1",
+      "role": "PC-152 card source 2; Sec. 2.3 U(1)' models & Table 14 (20 solutions)",
+      "year": 2019
+    },
+    {
+      "authors": "M. Cvetic, D. A. Demir, J. R. Espinosa, L. L. Everett, P. Langacker",
+      "ref": "arXiv:hep-ph/9703317",
+      "role": "CDEEL U(1)' EWSB & mu problem; PRD 56, 2861 (Crossref-verified 10.1103/PhysRevD.56.2861)",
+      "year": 1997
+    },
+    {
+      "authors": "S. F. King, S. Moretti, R. Nevzorov",
+      "ref": "arXiv:hep-ph/0510419",
+      "role": "E6SSM (three 27's + H_u', H_d', U(1)_N)",
+      "year": 2005
+    },
+    {
+      "authors": "P. Langacker",
+      "ref": "arXiv:0801.1345",
+      "role": "Rev. Mod. Phys. 81, 1199; E6 angle convention Eq. (47), Z-Z' & kinetic mixing",
+      "year": 2008
+    },
+    {
+      "authors": "ATLAS Collaboration",
+      "ref": "arXiv:1910.08447",
+      "role": "139 fb^-1 13 TeV dijet resonance limits (context for leptophobic Z')",
+      "year": 2019
+    },
+    {
+      "authors": "CMS Collaboration",
+      "ref": "arXiv:1911.03947v2",
+      "role": "137 fb^-1 13 TeV dijet resonance limits (context for leptophobic Z')",
+      "year": 2020
+    },
+    {
+      "authors": "H. Baer, V. Barger, J. Bolich, D. Sengupta, K. Zhang",
+      "ref": "arXiv:2505.09785v2",
+      "role": "2025 discrete-R/all-axion mu-problem context (non-overlapping with gauged U(1)')",
+      "year": 2025
+    },
+    {
+      "authors": "H. Baer, V. Barger, D. Sengupta",
+      "ref": "arXiv:2607.07921v2",
+      "role": "2026 discrete-R serendipitous PQ context (non-overlapping with gauged U(1)')",
+      "year": 2026
+    },
+    {
+      "authors": "X. Du, Y. Pan, F. Wang",
+      "ref": "arXiv:2611.12625v1",
+      "role": "Nov 2026 generalized-NMSSM + type-II seesaw mu-problem context",
+      "year": 2026
+    },
+    {
+      "authors": "S. Navas et al. (Particle Data Group)",
+      "ref": "PDG 2024 (10.1103/PhysRevD.110.030001)",
+      "role": "Gauge/Higgs summary (m_W=80.3692 GeV, m_Z=91.1880 GeV, m_h=125.20 GeV) & Sec. 87 Z' review (|chi|, |delta M^2/(M_Z'^2-M_Z^2)| ~ 10^-3)",
+      "year": 2024
+    },
+    {
+      "authors": "J. E. Kim and H. P. Nilles",
+      "ref": "DOI 10.1016/0370-2693(84)91890-2",
+      "role": "Crossref-verified original mu-problem & PQ mechanism paper",
+      "year": 1984
+    },
+    {
+      "authors": "G. F. Giudice and A. Masiero",
+      "ref": "DOI 10.1016/0370-2693(88)91613-9",
+      "role": "Crossref-verified Kahler mu-term paper",
+      "year": 1988
+    },
+    {
+      "authors": "J. A. Casas and C. Munoz",
+      "ref": "DOI 10.1016/0370-2693(93)90081-R",
+      "role": "Crossref-verified superpotential W_0 H_u H_d / M_P^2 mu-term paper",
+      "year": 1993
+    }
+  ],
+  "n_checked_by_calculation": 10,
+  "n_flagged": 7,
+  "n_manual_reading_only": 14
+}

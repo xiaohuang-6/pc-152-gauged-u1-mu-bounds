@@ -1,0 +1,555 @@
+{
+  "benchmarks": {
+    "BM1_psi_natural_mu": {
+      "derived_soft_masses_GeV2": {
+        "mHd2": "1.397972e+07",
+        "mHu2": "7.543267e+06",
+        "mS2": "-1.413985e+07",
+        "mu_eff_GeV": "307.732871"
+      },
+      "ewkinos_GeV": {
+        "charginos_2": [
+          "299.276026",
+          "811.203918"
+        ],
+        "neutralinos_6": [
+          "285.661473",
+          "309.808341",
+          "412.966686",
+          "811.140994",
+          "4213.440328",
+          "6713.479515"
+        ]
+      },
+      "fine_tuning": {
+        "Delta_EW_max": "1814.3210",
+        "components": {
+          "Dprime_Hd_over_tb2": "138.8154",
+          "Dprime_Hu": "1700.4887",
+          "mHd2_over_tb2": "274.4840",
+          "mHu2": "1814.3210",
+          "mu_eff2": "22.7773"
+        }
+      },
+      "gauge_sector": {
+        "abs_theta_ZZp": "1.318090e-04",
+        "delta_rho": "5.908791e-05",
+        "mZ0_GeV": "91.18530607",
+        "mZp_GeV": "5318.546363"
+      },
+      "higgs_sector_GeV": {
+        "MSSM_1loop_mh_upper_GeV": "126.360756",
+        "cp_odd_goldstone_max_abs_GeV2": "5.398e-79",
+        "delta_m22_1loop_GeV2": "10786.6898",
+        "mA_GeV": "2751.835734",
+        "mHpm_GeV": "2752.972011",
+        "naive_BLLS_mh_upper_GeV": "135.253124",
+        "oneloop_cp_even": [
+          "125.200000",
+          "2752.365116",
+          "5318.594552"
+        ],
+        "tree_cp_even": [
+          "75.547740",
+          "2752.216464",
+          "5318.594473"
+        ]
+      },
+      "inputs": {
+        "Alam_GeV": "6500.0000",
+        "M1_GeV": "400.00",
+        "M1p_GeV": "2500.00",
+        "M2_GeV": "800.00",
+        "Xt_GeV": "1498.04",
+        "gp": "0.47894084",
+        "lambda_S": "0.03200000",
+        "mD3_GeV": "800.00",
+        "mE3_GeV": "500.00",
+        "mL3_GeV": "500.00",
+        "mQ3_GeV": "800.00",
+        "mU3_GeV": "800.00",
+        "sin_chi": "0.00000000",
+        "tan_beta": "3.500000",
+        "vS_GeV": "13600.0000"
+      },
+      "name": "BM1_psi_natural_mu",
+      "physical_all_ok": true,
+      "sfermions_GeV": {
+        "M_S": "4192817.0148",
+        "dD_tL_GeV2": "3.5326e+06",
+        "dD_tR_GeV2": "3.5339e+06",
+        "m_sbot1": "2042.9066",
+        "m_sbot2": "2044.5230",
+        "m_snutau": "1944.5996",
+        "m_stau1": "1945.4770",
+        "m_stau2": "1946.4457",
+        "m_stop1": "1988.7268",
+        "m_stop2": "2108.2921"
+      },
+      "vacuum_GeV4": {
+        "V_EW": "-6.537129e+14",
+        "V_pureS": "-6.537129e+14"
+      },
+      "vacuum_is_deeper_than_pureS": true
+    },
+    "BM2_psi_lam0p1": {
+      "derived_soft_masses_GeV2": {
+        "mHd2": "2.129467e+07",
+        "mHu2": "7.378069e+06",
+        "mS2": "-1.413992e+07",
+        "mu_eff_GeV": "961.665222"
+      },
+      "ewkinos_GeV": {
+        "charginos_2": [
+          "774.600152",
+          "988.793720"
+        ],
+        "neutralinos_6": [
+          "397.685398",
+          "775.185300",
+          "963.027958",
+          "990.041355",
+          "4213.400027",
+          "6713.515931"
+        ]
+      },
+      "fine_tuning": {
+        "Delta_EW_max": "1774.5872",
+        "components": {
+          "Dprime_Hd_over_tb2": "138.8154",
+          "Dprime_Hu": "1700.4887",
+          "mHd2_over_tb2": "418.1090",
+          "mHu2": "1774.5872",
+          "mu_eff2": "222.4346"
+        }
+      },
+      "gauge_sector": {
+        "abs_theta_ZZp": "1.318090e-04",
+        "delta_rho": "5.908791e-05",
+        "mZ0_GeV": "91.18530607",
+        "mZp_GeV": "5318.546363"
+      },
+      "higgs_sector_GeV": {
+        "MSSM_1loop_mh_upper_GeV": "125.459494",
+        "cp_odd_goldstone_max_abs_GeV2": "1.769e-74",
+        "delta_m22_1loop_GeV2": "10541.2066",
+        "mA_GeV": "4047.595415",
+        "mHpm_GeV": "4048.309531",
+        "naive_BLLS_mh_upper_GeV": "134.693690",
+        "oneloop_cp_even": [
+          "125.200000",
+          "4047.878166",
+          "5318.630213"
+        ],
+        "tree_cp_even": [
+          "77.020474",
+          "4047.779627",
+          "5318.630158"
+        ]
+      },
+      "inputs": {
+        "Alam_GeV": "4500.0000",
+        "M1_GeV": "400.00",
+        "M1p_GeV": "2500.00",
+        "M2_GeV": "800.00",
+        "Xt_GeV": "1291.10",
+        "gp": "0.47894084",
+        "lambda_S": "0.10000000",
+        "mD3_GeV": "800.00",
+        "mE3_GeV": "500.00",
+        "mL3_GeV": "500.00",
+        "mQ3_GeV": "800.00",
+        "mU3_GeV": "800.00",
+        "sin_chi": "0.00000000",
+        "tan_beta": "3.500000",
+        "vS_GeV": "13600.0000"
+      },
+      "name": "BM2_psi_lam0p1",
+      "physical_all_ok": true,
+      "sfermions_GeV": {
+        "M_S": "4194656.6142",
+        "dD_tL_GeV2": "3.5326e+06",
+        "dD_tR_GeV2": "3.5339e+06",
+        "m_sbot1": "2041.3478",
+        "m_sbot2": "2046.0794",
+        "m_snutau": "1944.5996",
+        "m_stau1": "1944.4505",
+        "m_stau2": "1947.4712",
+        "m_stop1": "1997.2153",
+        "m_stop2": "2100.2526"
+      },
+      "vacuum_GeV4": {
+        "V_EW": "-6.537195e+14",
+        "V_pureS": "-6.537194e+14"
+      },
+      "vacuum_is_deeper_than_pureS": true
+    },
+    "BM3_N_natural_mu": {
+      "derived_soft_masses_GeV2": {
+        "mHd2": "1.494823e+07",
+        "mHu2": "6.130551e+06",
+        "mS2": "-1.424929e+07",
+        "mu_eff_GeV": "309.076374"
+      },
+      "ewkinos_GeV": {
+        "charginos_2": [
+          "300.592004",
+          "811.228124"
+        ],
+        "neutralinos_6": [
+          "286.844754",
+          "311.140793",
+          "413.093721",
+          "811.165432",
+          "4233.267334",
+          "6733.304220"
+        ]
+      },
+      "fine_tuning": {
+        "Delta_EW_max": "1474.5316",
+        "components": {
+          "Dprime_Hd_over_tb2": "167.8676",
+          "Dprime_Hu": "1370.9185",
+          "mHd2_over_tb2": "293.5001",
+          "mHu2": "1474.5316",
+          "mu_eff2": "22.9766"
+        }
+      },
+      "gauge_sector": {
+        "abs_theta_ZZp": "9.681806e-05",
+        "delta_rho": "3.212402e-05",
+        "mZ0_GeV": "91.18653537",
+        "mZp_GeV": "5338.909893"
+      },
+      "higgs_sector_GeV": {
+        "MSSM_1loop_mh_upper_GeV": "126.018564",
+        "cp_odd_goldstone_max_abs_GeV2": "5.398e-79",
+        "delta_m22_1loop_GeV2": "10693.2774",
+        "mA_GeV": "2649.641191",
+        "mHpm_GeV": "2650.826125",
+        "naive_BLLS_mh_upper_GeV": "131.857361",
+        "oneloop_cp_even": [
+          "125.200000",
+          "2650.182095",
+          "5338.953584"
+        ],
+        "tree_cp_even": [
+          "76.116444",
+          "2650.028995",
+          "5338.953538"
+        ]
+      },
+      "inputs": {
+        "Alam_GeV": "6000.0000",
+        "M1_GeV": "400.00",
+        "M1p_GeV": "2500.00",
+        "M2_GeV": "800.00",
+        "Xt_GeV": "1544.83",
+        "gp": "0.47894084",
+        "lambda_S": "0.03100000",
+        "mD3_GeV": "800.00",
+        "mE3_GeV": "500.00",
+        "mL3_GeV": "500.00",
+        "mQ3_GeV": "800.00",
+        "mU3_GeV": "800.00",
+        "sin_chi": "0.00000000",
+        "tan_beta": "3.500000",
+        "vS_GeV": "14100.0000"
+      },
+      "name": "BM3_N_natural_mu",
+      "physical_all_ok": true,
+      "sfermions_GeV": {
+        "M_S": "3505763.0690",
+        "dD_tL_GeV2": "2.8474e+06",
+        "dD_tR_GeV2": "2.8488e+06",
+        "m_sbot1": "1868.9231",
+        "m_sbot2": "2517.9995",
+        "m_snutau": "2438.4905",
+        "m_stau1": "1761.1125",
+        "m_stau2": "2439.6040",
+        "m_stop1": "1806.1755",
+        "m_stop2": "1940.9869"
+      },
+      "vacuum_GeV4": {
+        "V_EW": "-7.081300e+14",
+        "V_pureS": "-7.081299e+14"
+      },
+      "vacuum_is_deeper_than_pureS": true
+    },
+    "BM4_eta_tachyon_safe": {
+      "derived_soft_masses_GeV2": {
+        "mHd2": "8.402683e+06",
+        "mHu2": "1.222613e+07",
+        "mS2": "-1.463296e+07",
+        "mu_eff_GeV": "309.359217"
+      },
+      "ewkinos_GeV": {
+        "charginos_2": [
+          "300.207475",
+          "811.478289"
+        ],
+        "neutralinos_6": [
+          "286.141006",
+          "311.111901",
+          "413.519638",
+          "811.420625",
+          "4303.021824",
+          "6803.052457"
+        ]
+      },
+      "fine_tuning": {
+        "Delta_EW_max": "2940.6521",
+        "components": {
+          "Dprime_Hd_over_tb2": "78.2127",
+          "Dprime_Hu": "2815.6559",
+          "mHd2_over_tb2": "224.5588",
+          "mHu2": "2940.6521",
+          "mu_eff2": "23.0187"
+        }
+      },
+      "gauge_sector": {
+        "abs_theta_ZZp": "1.660273e-04",
+        "delta_rho": "9.702442e-05",
+        "mZ0_GeV": "91.18357659",
+        "mZp_GeV": "5410.522883"
+      },
+      "higgs_sector_GeV": {
+        "MSSM_1loop_mh_upper_GeV": "126.315740",
+        "cp_odd_goldstone_max_abs_GeV2": "8.843e-75",
+        "delta_m22_1loop_GeV2": "11815.4504",
+        "mA_GeV": "2487.427299",
+        "mHpm_GeV": "2488.699379",
+        "naive_BLLS_mh_upper_GeV": "138.330845",
+        "oneloop_cp_even": [
+          "125.199999",
+          "2488.257775",
+          "5410.552701"
+        ],
+        "tree_cp_even": [
+          "71.057860",
+          "2488.019003",
+          "5410.552568"
+        ]
+      },
+      "inputs": {
+        "Alam_GeV": "6000.0000",
+        "M1_GeV": "400.00",
+        "M1p_GeV": "2500.00",
+        "M2_GeV": "800.00",
+        "Xt_GeV": "1561.45",
+        "gp": "0.47894084",
+        "lambda_S": "0.02500000",
+        "mD3_GeV": "2500.00",
+        "mE3_GeV": "1200.00",
+        "mL3_GeV": "2500.00",
+        "mQ3_GeV": "1200.00",
+        "mU3_GeV": "1200.00",
+        "sin_chi": "0.00000000",
+        "tan_beta": "3.000000",
+        "vS_GeV": "17500.0000"
+      },
+      "name": "BM4_eta_tachyon_safe",
+      "physical_all_ok": true,
+      "sfermions_GeV": {
+        "M_S": "7313836.5368",
+        "dD_tL_GeV2": "5.8509e+06",
+        "dD_tR_GeV2": "5.8522e+06",
+        "m_sbot1": "1823.1589",
+        "m_sbot2": "2701.1192",
+        "m_snutau": "1822.1040",
+        "m_stau1": "1823.5075",
+        "m_stau2": "2700.8820",
+        "m_stop1": "2657.6291",
+        "m_stop2": "2752.0155"
+      },
+      "vacuum_GeV4": {
+        "V_EW": "-1.120165e+15",
+        "V_pureS": "-1.120165e+15"
+      },
+      "vacuum_is_deeper_than_pureS": true
+    },
+    "BM5_S_tachyon_safe": {
+      "derived_soft_masses_GeV2": {
+        "mHd2": "2.613278e+07",
+        "mHu2": "-4.981706e+06",
+        "mS2": "-1.381100e+07",
+        "mu_eff_GeV": "360.624458"
+      },
+      "ewkinos_GeV": {
+        "charginos_2": [
+          "350.573637",
+          "812.444793"
+        ],
+        "neutralinos_6": [
+          "329.083151",
+          "362.366900",
+          "420.880510",
+          "812.387532",
+          "4152.274349",
+          "6652.290056"
+        ]
+      },
+      "fine_tuning": {
+        "Delta_EW_max": "1328.7413",
+        "components": {
+          "Dprime_Hd_over_tb2": "454.1596",
+          "Dprime_Hu": "1328.7413",
+          "mHd2_over_tb2": "613.8190",
+          "mHu2": "1198.2095",
+          "mu_eff2": "31.2799"
+        }
+      },
+      "gauge_sector": {
+        "abs_theta_ZZp": "6.145542e-05",
+        "delta_rho": "1.254230e-05",
+        "mZ0_GeV": "91.18742815",
+        "mZp_GeV": "5255.678868"
+      },
+      "higgs_sector_GeV": {
+        "MSSM_1loop_mh_upper_GeV": "125.126827",
+        "cp_odd_goldstone_max_abs_GeV2": "1.349e-79",
+        "delta_m22_1loop_GeV2": "11017.5764",
+        "mA_GeV": "2756.844712",
+        "mHpm_GeV": "2758.008856",
+        "naive_BLLS_mh_upper_GeV": "125.468213",
+        "oneloop_cp_even": [
+          "125.200000",
+          "2757.454633",
+          "5255.706875"
+        ],
+        "tree_cp_even": [
+          "75.114691",
+          "2757.276085",
+          "5255.706865"
+        ]
+      },
+      "inputs": {
+        "Alam_GeV": "6000.0000",
+        "M1_GeV": "400.00",
+        "M1p_GeV": "2500.00",
+        "M2_GeV": "800.00",
+        "Xt_GeV": "1581.91",
+        "gp": "0.47894084",
+        "lambda_S": "0.01500000",
+        "mD3_GeV": "1200.00",
+        "mE3_GeV": "2400.00",
+        "mL3_GeV": "1200.00",
+        "mQ3_GeV": "2600.00",
+        "mU3_GeV": "2600.00",
+        "sin_chi": "0.00000000",
+        "tan_beta": "3.200000",
+        "vS_GeV": "34000.0000"
+      },
+      "name": "BM5_S_tachyon_safe",
+      "physical_all_ok": true,
+      "sfermions_GeV": {
+        "M_S": "4014495.7149",
+        "dD_tL_GeV2": "-2.7646e+06",
+        "dD_tR_GeV2": "-2.7633e+06",
+        "m_sbot1": "2000.1735",
+        "m_sbot2": "4851.6153",
+        "m_snutau": "4851.2078",
+        "m_stau1": "1731.8715",
+        "m_stau2": "4851.7498",
+        "m_stop1": "1940.1484",
+        "m_stop2": "2069.1695"
+      },
+      "vacuum_GeV4": {
+        "V_EW": "-3.991421e+15",
+        "V_pureS": "-3.991421e+15"
+      },
+      "vacuum_is_deeper_than_pureS": true
+    }
+  },
+  "decoupling_curve_psi_mu300_tb2": [
+    {
+      "excess_over_MSSM_exact_GeV": "-817.178305",
+      "excess_over_MSSM_naive_GeV": "39.112267",
+      "lambda_S": "0.424264",
+      "mZp_GeV": "394.065727",
+      "mh1_exact_3x3_tree_GeV": "-762.465505",
+      "mh_MSSM_tree_GeV": "54.712800",
+      "mh_naive_BLLS_tree_GeV": "93.825067",
+      "vS_GeV": "1000"
+    },
+    {
+      "excess_over_MSSM_exact_GeV": "-462.998359",
+      "excess_over_MSSM_naive_GeV": "23.926767",
+      "lambda_S": "0.212132",
+      "mZp_GeV": "783.594734",
+      "mh1_exact_3x3_tree_GeV": "-408.285559",
+      "mh_MSSM_tree_GeV": "54.712800",
+      "mh_naive_BLLS_tree_GeV": "78.639567",
+      "vS_GeV": "2000"
+    },
+    {
+      "excess_over_MSSM_exact_GeV": "-224.271927",
+      "excess_over_MSSM_naive_GeV": "20.095296",
+      "lambda_S": "0.121218",
+      "mZp_GeV": "1369.535245",
+      "mh1_exact_3x3_tree_GeV": "-169.559127",
+      "mh_MSSM_tree_GeV": "54.712800",
+      "mh_naive_BLLS_tree_GeV": "74.808096",
+      "vS_GeV": "3500"
+    },
+    {
+      "excess_over_MSSM_exact_GeV": "-144.207604",
+      "excess_over_MSSM_naive_GeV": "19.117222",
+      "lambda_S": "0.084853",
+      "mZp_GeV": "1955.860860",
+      "mh1_exact_3x3_tree_GeV": "-89.494804",
+      "mh_MSSM_tree_GeV": "54.712800",
+      "mh_naive_BLLS_tree_GeV": "73.830022",
+      "vS_GeV": "5000"
+    },
+    {
+      "excess_over_MSSM_exact_GeV": "-69.464138",
+      "excess_over_MSSM_naive_GeV": "18.538520",
+      "lambda_S": "0.053033",
+      "mZp_GeV": "3128.799002",
+      "mh1_exact_3x3_tree_GeV": "-14.751338",
+      "mh_MSSM_tree_GeV": "54.712800",
+      "mh_naive_BLLS_tree_GeV": "73.251320",
+      "vS_GeV": "8000"
+    },
+    {
+      "excess_over_MSSM_exact_GeV": "-9.539970",
+      "excess_over_MSSM_naive_GeV": "18.294554",
+      "lambda_S": "0.031196",
+      "mZp_GeV": "5318.546340",
+      "mh1_exact_3x3_tree_GeV": "45.172830",
+      "mh_MSSM_tree_GeV": "54.712800",
+      "mh_naive_BLLS_tree_GeV": "73.007354",
+      "vS_GeV": "13600"
+    },
+    {
+      "excess_over_MSSM_exact_GeV": "-3.988897",
+      "excess_over_MSSM_naive_GeV": "18.225010",
+      "lambda_S": "0.021213",
+      "mZp_GeV": "7821.219388",
+      "mh1_exact_3x3_tree_GeV": "50.723903",
+      "mh_MSSM_tree_GeV": "54.712800",
+      "mh_naive_BLLS_tree_GeV": "72.937810",
+      "vS_GeV": "20000"
+    }
+  ],
+  "symbolic_proof": {
+    "CP_odd_Z_Goldstone_exact_zero": true,
+    "CP_odd_Zp_Goldstone_exact_zero": true,
+    "charged_Goldstone_exact_zero": true,
+    "decoupling_schur_fixed_mu_vS_inf_equals_MSSM_tree": true,
+    "decoupling_schur_lam0_equals_MSSM_tree": true,
+    "decoupling_theorem": "For fixed mu_eff (lam ~ sqrt(2)*mu_eff/vS) and heavy Z' (vS -> inf), singlet mixing subtracts g'^2*v^2*(qHd*c_b^2+qHu*s_b^2)^2 + O(v^2/vS^2), cancelling 100% of the U(1)' D-term Higgs mass boost!",
+    "m11_higgs_basis_exact": "m_Z^2*cos^2(2*beta) + (1/2)*lam^2*v^2*sin^2(2*beta) + g'^2*v^2*(qHd*cos^2(beta) + qHu*sin^2(beta))^2",
+    "mA2_exact": "sqrt(2)*lam*Alam*vS/sin(2*beta) * (1 + v^2*sin^2(2*beta)/(4*vS^2))",
+    "mHpm2_exact": "sqrt(2)*lam*Alam*vS/sin(2*beta) + m_W^2 - (1/2)*lam^2*v^2"
+  },
+  "tachyon_counterexample_U1_S_mQ1TeV": {
+    "dD_tL_GeV2": "-1.3792e+06",
+    "m_stau1_signed_GeV": "-611.9449",
+    "m_stop1_signed_GeV": "-772.6047",
+    "physical_all_ok": false
+  },
+  "theorem": "T4",
+  "title": "Exact UMSSM scalar/stop/sfermion/neutralino diagonalization, D-term decoupling cancellation, and verified physical benchmarks"
+}

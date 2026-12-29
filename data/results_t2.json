@@ -1,0 +1,347 @@
+{
+  "cohen_pierce_benchmark_check": {
+    "parameters": "U(1)_N, g'=0.6, chi=0.01, tan(beta)=10",
+    "rows": [
+      {
+        "abs_theta_exact": "0.00422991578843",
+        "delta_mZ_MeV": "97.3433835728",
+        "delta_rho": "0.00213842780036",
+        "det_err": "0e-75",
+        "mZp_GeV": "1000",
+        "ratio_swapped_to_exact": "1.4886952",
+        "theta_cp_eq9_swapped_trig": "-0.00629705538105",
+        "theta_exact": "-0.00422991578843",
+        "vS_GeV": "2105.68820330"
+      },
+      {
+        "abs_theta_exact": "0.000672056909433",
+        "delta_mZ_MeV": "15.4590638050",
+        "delta_rho": "0.000339145410509",
+        "det_err": "0e-75",
+        "mZp_GeV": "2500",
+        "ratio_swapped_to_exact": "1.4887373",
+        "theta_cp_eq9_swapped_trig": "-0.00100051620076",
+        "theta_exact": "-0.000672056909433",
+        "vS_GeV": "5269.24939000"
+      },
+      {
+        "abs_theta_exact": "0.000161326775458",
+        "delta_mZ_MeV": "3.71069751126",
+        "delta_rho": "8.13906220490e-5",
+        "det_err": "0e-76",
+        "mZp_GeV": "5100",
+        "ratio_swapped_to_exact": "1.4887383",
+        "theta_cp_eq9_swapped_trig": "-0.000240173356775",
+        "theta_exact": "-0.000161326775458",
+        "vS_GeV": "10750.7413072"
+      }
+    ],
+    "tan_beta_sensitivity_at_1TeV": {
+      "tb_1.5": "0.0010285497",
+      "tb_10.0": "0.0042202660",
+      "tb_2.0": "0.0021822358",
+      "tb_3.0": "0.0032540828"
+    }
+  },
+  "e6_ewpo_table": {
+    "N": {
+      "at_5p1TeV_tb10_chi0": {
+        "abs_theta_ZZp": "0.000122443049212",
+        "delta_mZ_MeV": "2.13761185507",
+        "delta_rho": "4.68852704666e-5",
+        "det_err": "0e-77",
+        "mZp_GeV": "5100.12725543",
+        "vS_GeV": "14029.6913773"
+      },
+      "blind_spot_tan_beta_chi0": "1.22474487139",
+      "tan_beta_scan": {
+        "1.5": {
+          "mZp_min_drho_1e3_GeV": "261.2658590",
+          "mZp_min_ewpo_GeV": "867.9809152",
+          "mZp_min_theta_1e3_GeV": "867.9809152",
+          "sin_chi_cancel": "-0.188422287906"
+        },
+        "10": {
+          "mZp_min_drho_1e3_GeV": "1104.128490",
+          "mZp_min_ewpo_GeV": "1784.344281",
+          "mZp_min_theta_1e3_GeV": "1784.344281",
+          "sin_chi_cancel": "-0.796286269519"
+        },
+        "2": {
+          "mZp_min_drho_1e3_GeV": "566.0760278",
+          "mZp_min_ewpo_GeV": "1277.633313",
+          "mZp_min_theta_1e3_GeV": "1277.633313",
+          "sin_chi_cancel": "-0.408248290464"
+        },
+        "30": {
+          "mZp_min_drho_1e3_GeV": "1129.010679",
+          "mZp_min_ewpo_GeV": "1804.337895",
+          "mZp_min_theta_1e3_GeV": "1804.337895",
+          "sin_chi_cancel": "-0.814231052124"
+        },
+        "5": {
+          "mZp_min_drho_1e3_GeV": "1023.291281",
+          "mZp_min_ewpo_GeV": "1717.783719",
+          "mZp_min_theta_1e3_GeV": "1717.783719",
+          "sin_chi_cancel": "-0.737987294300"
+        },
+        "50": {
+          "mZp_min_drho_1e3_GeV": "1131.020356",
+          "mZp_min_ewpo_GeV": "1805.943072",
+          "mZp_min_theta_1e3_GeV": "1805.943072",
+          "sin_chi_cancel": "-0.815680410815"
+        }
+      }
+    },
+    "S": {
+      "at_5p1TeV_tb10_chi0": {
+        "abs_theta_ZZp": "5.25267275963e-5",
+        "delta_mZ_MeV": "0.393368334441",
+        "delta_rho": "8.62768960463e-6",
+        "det_err": "0e-77",
+        "mZp_GeV": "5100.02328377",
+        "vS_GeV": "34365.5851230"
+      },
+      "blind_spot_tan_beta_chi0": null,
+      "tan_beta_scan": {
+        "1.5": {
+          "mZp_min_drho_1e3_GeV": "817.7369423",
+          "mZp_min_ewpo_GeV": "1535.591340",
+          "mZp_min_theta_1e3_GeV": "1535.591340",
+          "sin_chi_cancel": "0.589743589744"
+        },
+        "10": {
+          "mZp_min_drho_1e3_GeV": "473.6397141",
+          "mZp_min_ewpo_GeV": "1168.672704",
+          "mZp_min_theta_1e3_GeV": "1168.672704",
+          "sin_chi_cancel": "0.341584158416"
+        },
+        "2": {
+          "mZp_min_drho_1e3_GeV": "693.2987119",
+          "mZp_min_ewpo_GeV": "1413.933688",
+          "mZp_min_theta_1e3_GeV": "1413.933688",
+          "sin_chi_cancel": "0.500000000000"
+        },
+        "30": {
+          "mZp_min_drho_1e3_GeV": "463.4816028",
+          "mZp_min_ewpo_GeV": "1156.072566",
+          "mZp_min_theta_1e3_GeV": "1156.072566",
+          "sin_chi_cancel": "0.334258231595"
+        },
+        "5": {
+          "mZp_min_drho_1e3_GeV": "506.6413664",
+          "mZp_min_ewpo_GeV": "1208.701799",
+          "mZp_min_theta_1e3_GeV": "1208.701799",
+          "sin_chi_cancel": "0.365384615385"
+        },
+        "50": {
+          "mZp_min_drho_1e3_GeV": "462.6611556",
+          "mZp_min_ewpo_GeV": "1155.048883",
+          "mZp_min_theta_1e3_GeV": "1155.048883",
+          "sin_chi_cancel": "0.333666533387"
+        }
+      }
+    },
+    "chi": {
+      "at_5p1TeV_tb10_chi0": null,
+      "blind_spot_tan_beta_chi0": null,
+      "tan_beta_scan": {
+        "1.5": {
+          "mZp_min_drho_1e3_GeV": "1132.152056",
+          "mZp_min_ewpo_GeV": "1806.846359",
+          "mZp_min_theta_1e3_GeV": "1806.846359",
+          "sin_chi_cancel": "0.816496580928"
+        },
+        "10": {
+          "mZp_min_drho_1e3_GeV": "1132.152056",
+          "mZp_min_ewpo_GeV": "1806.846359",
+          "mZp_min_theta_1e3_GeV": "1806.846359",
+          "sin_chi_cancel": "0.816496580928"
+        },
+        "2": {
+          "mZp_min_drho_1e3_GeV": "1132.152056",
+          "mZp_min_ewpo_GeV": "1806.846359",
+          "mZp_min_theta_1e3_GeV": "1806.846359",
+          "sin_chi_cancel": "0.816496580928"
+        },
+        "30": {
+          "mZp_min_drho_1e3_GeV": "1132.152056",
+          "mZp_min_ewpo_GeV": "1806.846359",
+          "mZp_min_theta_1e3_GeV": "1806.846359",
+          "sin_chi_cancel": "0.816496580928"
+        },
+        "5": {
+          "mZp_min_drho_1e3_GeV": "1132.152056",
+          "mZp_min_ewpo_GeV": "1806.846359",
+          "mZp_min_theta_1e3_GeV": "1806.846359",
+          "sin_chi_cancel": "0.816496580928"
+        },
+        "50": {
+          "mZp_min_drho_1e3_GeV": "1132.152056",
+          "mZp_min_ewpo_GeV": "1806.846359",
+          "mZp_min_theta_1e3_GeV": "1806.846359",
+          "sin_chi_cancel": "0.816496580928"
+        }
+      }
+    },
+    "eta": {
+      "at_5p1TeV_tb10_chi0": {
+        "abs_theta_ZZp": "0.000202469811239",
+        "delta_mZ_MeV": "5.84554306946",
+        "delta_rho": "0.000128220932671",
+        "det_err": "0e-77",
+        "mZp_GeV": "5100.33208604",
+        "vS_GeV": "17182.7925615"
+      },
+      "blind_spot_tan_beta_chi0": "0.500000000000",
+      "tan_beta_scan": {
+        "1.5": {
+          "mZp_min_drho_1e3_GeV": "1137.720963",
+          "mZp_min_ewpo_GeV": "1811.284728",
+          "mZp_min_theta_1e3_GeV": "1811.284728",
+          "sin_chi_cancel": "0.820512820513"
+        },
+        "10": {
+          "mZp_min_drho_1e3_GeV": "1825.915419",
+          "mZp_min_ewpo_GeV": "2294.611540",
+          "mZp_min_theta_1e3_GeV": "2294.611540",
+          "sin_chi_cancel": null
+        },
+        "2": {
+          "mZp_min_drho_1e3_GeV": "1386.597424",
+          "mZp_min_ewpo_GeV": "1999.604198",
+          "mZp_min_theta_1e3_GeV": "1999.604198",
+          "sin_chi_cancel": null
+        },
+        "30": {
+          "mZp_min_drho_1e3_GeV": "1846.231642",
+          "mZp_min_ewpo_GeV": "2307.341834",
+          "mZp_min_theta_1e3_GeV": "2307.341834",
+          "sin_chi_cancel": null
+        },
+        "5": {
+          "mZp_min_drho_1e3_GeV": "1759.912115",
+          "mZp_min_ewpo_GeV": "2252.756937",
+          "mZp_min_theta_1e3_GeV": "2252.756937",
+          "sin_chi_cancel": null
+        },
+        "50": {
+          "mZp_min_drho_1e3_GeV": "1847.872536",
+          "mZp_min_ewpo_GeV": "2308.366966",
+          "mZp_min_theta_1e3_GeV": "2308.366966",
+          "sin_chi_cancel": null
+        }
+      }
+    },
+    "psi": {
+      "at_5p1TeV_tb10_chi0": {
+        "abs_theta_ZZp": "0.000158870573274",
+        "delta_mZ_MeV": "3.59886035993",
+        "delta_rho": "7.89374352356e-5",
+        "det_err": "0e-77",
+        "mZp_GeV": "5100.20949930",
+        "vS_GeV": "13584.1902641"
+      },
+      "blind_spot_tan_beta_chi0": "1.00000000000",
+      "tan_beta_scan": {
+        "1.5": {
+          "mZp_min_drho_1e3_GeV": "562.1546227",
+          "mZp_min_ewpo_GeV": "1273.200318",
+          "mZp_min_theta_1e3_GeV": "1273.200318",
+          "sin_chi_cancel": "-0.405420212842"
+        },
+        "10": {
+          "mZp_min_drho_1e3_GeV": "1432.659405",
+          "mZp_min_ewpo_GeV": "2032.545717",
+          "mZp_min_theta_1e3_GeV": "2032.545717",
+          "sin_chi_cancel": null
+        },
+        "2": {
+          "mZp_min_drho_1e3_GeV": "876.9612114",
+          "mZp_min_ewpo_GeV": "1590.226688",
+          "mZp_min_theta_1e3_GeV": "1590.226688",
+          "sin_chi_cancel": "-0.632455532034"
+        },
+        "30": {
+          "mZp_min_drho_1e3_GeV": "1458.357619",
+          "mZp_min_ewpo_GeV": "2050.694010",
+          "mZp_min_theta_1e3_GeV": "2050.694010",
+          "sin_chi_cancel": null
+        },
+        "5": {
+          "mZp_min_drho_1e3_GeV": "1349.171094",
+          "mZp_min_ewpo_GeV": "1972.433451",
+          "mZp_min_theta_1e3_GeV": "1972.433451",
+          "sin_chi_cancel": "-0.973008510821"
+        },
+        "50": {
+          "mZp_min_drho_1e3_GeV": "1460.433205",
+          "mZp_min_ewpo_GeV": "2052.152800",
+          "mZp_min_theta_1e3_GeV": "2052.152800",
+          "sin_chi_cancel": null
+        }
+      }
+    }
+  },
+  "inputs": {
+    "g2": "0.649450439238",
+    "gY": "0.356170277800",
+    "gZ": "0.740704488858",
+    "gp_gut_g1_mz": "0.459813851444",
+    "mZ_GeV": "91.18800000",
+    "s2w_msbar": "0.23122000",
+    "v_GeV": "246.2196500"
+  },
+  "leptophobic_ewpo_normalized_qS_eq_sqrt2_over_3": {
+    "has_chi0_blind_spot": false,
+    "tan_beta_scan": {
+      "1.5": {
+        "mZp_min_drho_1e3_GeV": "2023.756642",
+        "mZp_min_ewpo_GeV": "2415.727754",
+        "mZp_min_theta_1e3_GeV": "2415.727754"
+      },
+      "10": {
+        "mZp_min_drho_1e3_GeV": "2894.261424",
+        "mZp_min_ewpo_GeV": "2894.261424",
+        "mZp_min_theta_1e3_GeV": "2888.934686"
+      },
+      "2": {
+        "mZp_min_drho_1e3_GeV": "2338.563230",
+        "mZp_min_ewpo_GeV": "2596.829307",
+        "mZp_min_theta_1e3_GeV": "2596.829307"
+      },
+      "30": {
+        "mZp_min_drho_1e3_GeV": "2919.959638",
+        "mZp_min_ewpo_GeV": "2919.959638",
+        "mZp_min_theta_1e3_GeV": "2901.731802"
+      },
+      "5": {
+        "mZp_min_drho_1e3_GeV": "2810.773113",
+        "mZp_min_ewpo_GeV": "2846.962460",
+        "mZp_min_theta_1e3_GeV": "2846.962460"
+      },
+      "50": {
+        "mZp_min_drho_1e3_GeV": "2922.035224",
+        "mZp_min_ewpo_GeV": "2922.035224",
+        "mZp_min_theta_1e3_GeV": "2902.762933"
+      }
+    }
+  },
+  "symbolic_proof": {
+    "KT_eq_I3": true,
+    "cohen_pierce_0803_0765_erratum": {
+      "eq8_error": "Eq. (8) omits squares on Q'_{Hu,mixed}, Q'_{Hd,mixed} AND swaps cos^2(beta) <-> sin^2(beta) for tan(beta) = v_u/v_d.",
+      "eq9_error": "Eq. (9) swaps cos^2(beta) <-> sin^2(beta) for tan(beta) = v_u/v_d (and flips overall sign under Z = c_W W^3 - s_W B, T_3(H_u^0) = -1/2)."
+    },
+    "delta_sq_Z_Zprime": "gp*v**2*sqrt(g2**2 + gY**2)*(cb**2*(gY*s_chi/(2*c_chi*gp) + qHd/c_chi) - sb**2*(-gY*s_chi/(2*c_chi*gp) + qHu/c_chi))/2",
+    "det_M2_diff": "0",
+    "det_M2_exact_identity": "mZ1^2 * (gp*qS/c_chi)^2 * vS^2 + (1/4)*gZ^2*gp^2*v^4*s_beta^2*c_beta^2*(qHu+qHd)^2/c_chi^2",
+    "exact_delta_rho_all_orders": "sin^2(theta_ZZ') * (m_{Z'}^2 - m_{Z^0}^2) / m_{Z^0}^2",
+    "kinetic_mixing_cancels_in_qHu_plus_qHd": true,
+    "mZ1_sq": "v**2*(g2**2/4 + gY**2/4)",
+    "mZ2_sq": "gp**2*v**2*(cb**2*(gY*s_chi/(2*c_chi*gp) + qHd/c_chi)**2 + sb**2*(-gY*s_chi/(2*c_chi*gp) + qHu/c_chi)**2) + gp**2*qS**2*vS**2/c_chi**2",
+    "photon_mass_exact_zero_all_orders_chi": true
+  },
+  "theorem": "T2",
+  "title": "Exact 3x3 (B, W^3, B') gauge canonicalization, Z-Z' mixing, Cohen-Pierce erratum, and EWPO vs Dec 2026 LHC bounds"
+}

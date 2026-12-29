@@ -1,0 +1,457 @@
+{
+  "basis_decomposition": {
+    "A3_mssm_per_gen": "-hd - hu",
+    "basis_identity_residuals": {
+      "Dc": "0",
+      "Ec": "0",
+      "Hd": "0",
+      "Hu": "0",
+      "L": "0",
+      "Q": "0",
+      "S": "0",
+      "Uc": "0"
+    },
+    "coeffs": {
+      "c_BL": "-3*d/2 - e/2 - 3*hd/2 + hu/2",
+      "c_Y": "-6*d/5 + 2*e/5 - 6*hd/5 + 4*hu/5",
+      "c_chi_hat": "3*d/10 - e/10 + hd/20 + hu/20",
+      "c_psi_hat": "-hd/4 - hu/4"
+    },
+    "mu_bare_charge": "hu + hd = -s = -4 * c_psi_hat",
+    "no_exotic_forces_s_eq_0": true
+  },
+  "complete_su5_obstruction": {
+    "A1_eq": "5*M + 3*hd + 3*hu + ng*(9*d + 3*e + 4*hd - 8*hu)",
+    "A2_eq": "M + hd + hu - ng*(3*d + e + 4*hd)",
+    "A3_eq": "M - ng*(hd + hu)",
+    "linear_combination_2A3_plus_3A2_minus_A1": "6*ng*(-3*d - e - 3*hd + hu)",
+    "non_universal_5_5bar_ng3": {
+      "Dp_minus_Lp_over_Lp": "Lp/2",
+      "Dp_over_Lp": "3*Lp/2",
+      "charge_splitting_mandatory_when_s_ne_0": true,
+      "s_over_Lp": "-Lp/2"
+    },
+    "su5_dynkin_triples": {
+      "10": [
+        3,
+        3,
+        15
+      ],
+      "15": [
+        7,
+        7,
+        35
+      ],
+      "24": [
+        10,
+        10,
+        50
+      ],
+      "5": [
+        1,
+        1,
+        5
+      ]
+    },
+    "su5_exotic_A1_formula": "2*Dp + 3*Lp (since 6*(3*(1/3)^2*Dp + 2*(1/2)^2*Lp) = 2*Dp + 3*Lp)",
+    "universal_su5_forced_M": "0",
+    "universal_su5_forced_s": "0"
+  },
+  "e6_and_cms_table1": {
+    "exact_cu_over_cd_ratios": {
+      "N": "2/5",
+      "S": "2/65",
+      "chi": "1/5",
+      "eta": "8/5",
+      "psi": "1"
+    },
+    "g1_5p1TeV_mssm_1loop": "0.478940842769290916",
+    "g1_mz": "0.461468507787833486",
+    "g1_sq_mz": "0.212953183679929735",
+    "models": {
+      "N": {
+        "charges": {
+          "Dc": "0.316227766016837933",
+          "Ec": "0.158113883008418967",
+          "Hd": "-0.474341649025256900",
+          "Hu": "-0.316227766016837933",
+          "L": "0.316227766016837933",
+          "Nc": "0e-79",
+          "Q": "0.158113883008418967",
+          "S": "0.790569415042094833",
+          "Uc": "0.158113883008418967"
+        },
+        "cms_table1": {
+          "B_ee": 0.056,
+          "angle_pi": 0.42,
+          "c_d": 0.00148,
+          "c_u": 0.000594,
+          "cu_cd": 0.4,
+          "gamma_over_m": 0.0064
+        },
+        "forbids_bare_mu": true,
+        "rel_err_vs_cms": {
+          "B_ee": 0.007936507936508012,
+          "c_d": 0.0007827342345639665,
+          "c_u": 0.0041471021327640235,
+          "c_u_over_c_d": 0.0,
+          "gamma_over_m": 0.00705414561082566
+        },
+        "sm_only_lo": {
+          "B_ee": "0.0555555555556",
+          "c_d": "0.00147884155333",
+          "c_u": "0.000591536621333",
+          "c_u_over_c_d": "0.400000000000",
+          "gamma_over_m": "0.00635485346809"
+        },
+        "theta_E_exact": "atan(sqrt(15))",
+        "theta_E_over_pi": "0.419569376744833756",
+        "with_3_nuR_gamma_over_m": "0.00635485346809"
+      },
+      "S": {
+        "charges": {
+          "Dc": "0.516397779494322251",
+          "Ec": "-0.0645497224367902814",
+          "Hd": "-0.451848057057531970",
+          "Hu": "0.129099444873580563",
+          "L": "0.516397779494322251",
+          "Nc": "-0.645497224367902814",
+          "Q": "-0.0645497224367902814",
+          "S": "0.322748612183951407",
+          "Uc": "-0.0645497224367902814"
+        },
+        "cms_table1": {
+          "B_ee": 0.066,
+          "angle_pi": 0.129,
+          "c_d": 0.00379,
+          "c_u": 0.000118,
+          "cu_cd": 0.031,
+          "gamma_over_m": 0.0117
+        },
+        "forbids_bare_mu": true,
+        "rel_err_vs_cms": {
+          "B_ee": 0.0052035506580960615,
+          "c_d": 0.0008626268759459835,
+          "c_u": 0.012586533470621905,
+          "c_u_over_c_d": 0.007444168734491253,
+          "gamma_over_m": 0.004225240042765315
+        },
+        "sm_only_lo": {
+          "B_ee": "0.0656565656566",
+          "c_d": "0.00378673064414",
+          "c_u": "0.000116514789050",
+          "c_u_over_c_d": "0.0307692307692",
+          "gamma_over_m": "0.0116505646915"
+        },
+        "theta_E_exact": "atan(sqrt(15)/9)",
+        "theta_E_over_pi": "0.129354065117250634",
+        "with_3_nuR_gamma_over_m": "0.0151810388404"
+      },
+      "chi": {
+        "charges": {
+          "Dc": "0.474341649025256900",
+          "Ec": "-0.158113883008418967",
+          "Hd": "-0.316227766016837933",
+          "Hu": "0.316227766016837933",
+          "L": "0.474341649025256900",
+          "Nc": "-0.790569415042094833",
+          "Q": "-0.158113883008418967",
+          "S": "0",
+          "Uc": "-0.158113883008418967"
+        },
+        "cms_table1": {
+          "B_ee": 0.061,
+          "angle_pi": 0.0,
+          "c_d": 0.00323,
+          "c_u": 0.000646,
+          "cu_cd": 0.2,
+          "gamma_over_m": 0.0117
+        },
+        "forbids_bare_mu": false,
+        "rel_err_vs_cms": {
+          "B_ee": 0.006458022851465425,
+          "c_d": 0.001063966226054258,
+          "c_u": 0.0010639662260543922,
+          "c_u_over_c_d": 0.0,
+          "gamma_over_m": 0.004225240042765315
+        },
+        "sm_only_lo": {
+          "B_ee": "0.0606060606061",
+          "c_d": "0.00322656338909",
+          "c_u": "0.000645312677818",
+          "c_u_over_c_d": "0.200000000000",
+          "gamma_over_m": "0.0116505646915"
+        },
+        "theta_E_exact": "0",
+        "theta_E_over_pi": "0",
+        "with_3_nuR_gamma_over_m": "0.0169462759149"
+      },
+      "eta": {
+        "charges": {
+          "Dc": "0.129099444873580563",
+          "Ec": "-0.258198889747161126",
+          "Hd": "0.129099444873580563",
+          "Hu": "0.516397779494322251",
+          "L": "0.129099444873580563",
+          "Nc": "-0.645497224367902814",
+          "Q": "-0.258198889747161126",
+          "S": "-0.645497224367902814",
+          "Uc": "-0.258198889747161126"
+        },
+        "cms_table1": {
+          "B_ee": 0.037,
+          "angle_pi": -0.29,
+          "c_d": 0.000659,
+          "c_u": 0.00105,
+          "cu_cd": 1.59,
+          "gamma_over_m": 0.0064
+        },
+        "forbids_bare_mu": true,
+        "rel_err_vs_cms": {
+          "B_ee": 0.001001001001000995,
+          "c_d": 0.002635944472874421,
+          "c_u": 0.0015434858550487087,
+          "c_u_over_c_d": 0.0062893081761006345,
+          "gamma_over_m": 0.00705414561082566
+        },
+        "sm_only_lo": {
+          "B_ee": "0.0370370370370",
+          "c_d": "0.000657262912592",
+          "c_u": "0.00105162066015",
+          "c_u_over_c_d": "1.60000000000",
+          "gamma_over_m": "0.00635485346809"
+        },
+        "theta_E_exact": "-atan(sqrt(15)/3)",
+        "theta_E_over_pi": "-0.290215311627583122",
+        "with_3_nuR_gamma_over_m": "0.00988532761703"
+      },
+      "psi": {
+        "charges": {
+          "Dc": "0.204124145231931508",
+          "Ec": "0.204124145231931508",
+          "Hd": "-0.408248290463863016",
+          "Hu": "-0.408248290463863016",
+          "L": "0.204124145231931508",
+          "Nc": "0.204124145231931508",
+          "Q": "0.204124145231931508",
+          "S": "0.816496580927726033",
+          "Uc": "0.204124145231931508"
+        },
+        "cms_table1": {
+          "B_ee": 0.044,
+          "angle_pi": 0.5,
+          "c_d": 0.00079,
+          "c_u": 0.00079,
+          "cu_cd": 1.0,
+          "gamma_over_m": 0.0053
+        },
+        "forbids_bare_mu": true,
+        "rel_err_vs_cms": {
+          "B_ee": 0.010101010101010199,
+          "c_d": 0.0016259555558849296,
+          "c_u": 0.0016259555558849296,
+          "c_u_over_c_d": 0.0,
+          "gamma_over_m": 0.0008092031303905581
+        },
+        "sm_only_lo": {
+          "B_ee": "0.0444444444444",
+          "c_d": "0.000788715495111",
+          "c_u": "0.000788715495111",
+          "c_u_over_c_d": "1.00000000000",
+          "gamma_over_m": "0.00529571122341"
+        },
+        "theta_E_exact": "pi/2",
+        "theta_E_over_pi": "0.500000000000000000",
+        "with_3_nuR_gamma_over_m": "0.00564875863830"
+      }
+    },
+    "operator_charges_E6": {
+      "LH_u": "-sqrt(6)*sin(theta_E)/12 + sqrt(10)*cos(theta_E)/4",
+      "LLEc": "sqrt(6)*sin(theta_E)/4 + sqrt(10)*cos(theta_E)/4",
+      "LQDc": "sqrt(6)*sin(theta_E)/4 + sqrt(10)*cos(theta_E)/4",
+      "NcNc": "sqrt(6)*sin(theta_E)/6 - sqrt(10)*cos(theta_E)/2",
+      "QQQH": "sqrt(6)*sin(theta_E)/12 - sqrt(10)*cos(theta_E)/20",
+      "QQQL": "sqrt(6)*sin(theta_E)/3",
+      "SHuHd": "0",
+      "SPP_c": "0",
+      "UcDcDc": "sqrt(6)*sin(theta_E)/4 + sqrt(10)*cos(theta_E)/4",
+      "UcUcDcEc": "sqrt(6)*sin(theta_E)/3",
+      "mu_bare_HuHd": "-sqrt(6)*sin(theta_E)/3"
+    },
+    "operator_zeros_E6": {
+      "LH_u": "tan(theta_E) = sqrt(15) (theta_E/pi = 0.419569)",
+      "LLEc": "tan(theta_E) = -sqrt(15)/3 (theta_E/pi = -0.290215)",
+      "LQDc": "tan(theta_E) = -sqrt(15)/3 (theta_E/pi = -0.290215)",
+      "NcNc": "tan(theta_E) = sqrt(15) (theta_E/pi = 0.419569)",
+      "QQQH": "tan(theta_E) = sqrt(15)/5 (theta_E/pi = 0.209785)",
+      "QQQL": "tan(theta_E) = 0 (theta_E/pi = 0.000000)",
+      "SHuHd": "identically zero",
+      "SPP_c": "identically zero",
+      "UcDcDc": "tan(theta_E) = -sqrt(15)/3 (theta_E/pi = -0.290215)",
+      "UcUcDcEc": "tan(theta_E) = 0 (theta_E/pi = 0.000000)",
+      "mu_bare_HuHd": "tan(theta_E) = 0 (theta_E/pi = 0.000000)"
+    }
+  },
+  "landau_pole_ceilings": {
+    "S2_27_exact": "3 (universal for all theta_E)",
+    "cases": {
+      "3x27_E6_all_theta": {
+        "alpha_prime_inv_at_GUT_if_g_eq_g1": "11.710078392473",
+        "b_prime": "9.0000000000000",
+        "g_prime_max_alpha_inv_gt_1": "0.51007219569720",
+        "g_prime_max_landau_pole": "0.51543588549684",
+        "gut_normalized_g1_survives_below_LP": true
+      },
+      "E6SSM_3x27_plus_Hprime": {
+        "alpha_prime_inv_at_GUT_if_g_eq_g1": "8.2939718423743",
+        "b_prime": "9.6500000000000",
+        "g_prime_max_alpha_inv_gt_1": "0.49293798605446",
+        "g_prime_max_landau_pole": "0.49777404705277",
+        "gut_normalized_g1_survives_below_LP": true
+      },
+      "MSSM_plus_S_chi": {
+        "alpha_prime_inv_at_GUT_if_g_eq_g1": "35.228658102771",
+        "b_prime": "4.5250000000000",
+        "g_prime_max_alpha_inv_gt_1": "0.71210230037634",
+        "g_prime_max_landau_pole": "0.72691999430902",
+        "gut_normalized_g1_survives_below_LP": true
+      },
+      "MSSM_plus_S_psi": {
+        "alpha_prime_inv_at_GUT_if_g_eq_g1": "41.491520111286",
+        "b_prime": "3.3333333333333",
+        "g_prime_max_alpha_inv_gt_1": "0.82376262980403",
+        "g_prime_max_landau_pole": "0.84694758430280",
+        "gut_normalized_g1_survives_below_LP": true
+      },
+      "MW_eq22_SO10_1pair": {
+        "alpha_prime_inv_at_GUT_if_g_eq_g1": "22.056939577870",
+        "b_prime": "7.0312500000000",
+        "g_prime_max_alpha_inv_gt_1": "0.57541535102103",
+        "g_prime_max_landau_pole": "0.58314913584273",
+        "gut_normalized_g1_survives_below_LP": true
+      }
+    },
+    "g1_mz": "0.461468507787833486",
+    "landau_ceiling_8pi2_over_ln": "2.39106736852116330",
+    "ln_MGUT_over_MZ": "33.0215853589890281"
+  },
+  "leptophobia_and_kinetic_mixing": {
+    "E6_hypercharge_traces": {
+      "Tr_10_Y_Qchi_hat": 0,
+      "Tr_10_Y_Qpsi_hat": 0,
+      "Tr_16_Y_Qchi_hat": 0,
+      "Tr_16_Y_Qpsi_hat": 0,
+      "Tr_MSSM_3gen_plus_Higgs_Y_Qchi_hat": 4,
+      "Tr_MSSM_3gen_plus_Higgs_Y_Qpsi_hat": 0,
+      "note": "Full 27 of E6 has exact zero 1-loop kinetic mixing Tr(Y Q')=0 for ALL theta_E; pure MSSM+S has Tr(Y Q_chi_hat)=4 != 0, Tr(Y Q_psi_hat)=0!"
+    },
+    "exotic_s_coupling_Dp_Lp_eq_minus_s_solution": "[{q: 0, s: 0}]",
+    "general_leptophobic_charges": {
+      "d": "-q",
+      "e": "0",
+      "hd": "0",
+      "hu": "-s",
+      "l": "0",
+      "u": "-q + s"
+    },
+    "leptophobic_plus_5_5bar_anomaly_solution": {
+      "Dp_ng3": "-3*s",
+      "Dp_over_s": "-ng",
+      "Lp_ng3": "-2*s",
+      "Lp_over_s": "1 - ng",
+      "q_ng3": "s/3",
+      "q_over_s": "1/3"
+    },
+    "su5_leptophobic_forced_s": "0",
+    "tr_Y_Q2_full_after_anom_cancel": "s*(-3*Dm*ng - 3*Lm*(ng - 1) - s*(2*ng - 3))/3",
+    "tr_Y_Q2_mssm_leptophobic": "s*(4*ng*q - 2*ng*s + s)",
+    "tr_Y_Q2_no_split_ng3": "-s**2",
+    "tr_Y_Q_full_with_chiral_exotic_split": "Dm + Lm - 4*ng*s/3 - s",
+    "tr_Y_Q_mssm_after_anom_cancel": "s*(-4*ng - 3)/3",
+    "tr_Y_Q_mssm_after_anom_cancel_ng3": "-5*s",
+    "tr_Y_Q_mssm_leptophobic": "2*ng*(q - s) - s"
+  },
+  "literature_charge_tables": {
+    "CDEEL_table3": {
+      "cancelled_by_3_PPc_and_2_HuHd": true,
+      "charges_2sqrt10": {
+        "Dc": 2,
+        "Ec": 1,
+        "Hd": -3,
+        "Hu": -2,
+        "L": 2,
+        "Q": 1,
+        "S": 5,
+        "Uc": 1
+      },
+      "identically_E6_U1_N": true,
+      "mssm_anomalies_2A3_2A2_6A1": [
+        15,
+        10,
+        60
+      ],
+      "operators": {
+        "HuHd": -5,
+        "LEcHd": 0,
+        "LHu": 0,
+        "LLEc": 5,
+        "LQDc": 5,
+        "QDcHd": 0,
+        "QQQL": 5,
+        "QUcHu": 0,
+        "SHuHd": 0,
+        "UcDcDc": 5,
+        "UcUcDcEc": 5
+      }
+    },
+    "HPT_table4": {
+      "bare_LHu_charge": 27,
+      "charges": {
+        "Dc": 31,
+        "Ec": 29,
+        "Hd": -31,
+        "Hu": 25,
+        "L": 2,
+        "Q": 0,
+        "S": 3,
+        "Uc": -25
+      },
+      "note": "Table 4 gives Q'(S^2 H_u H_d)=0 (Kim-Nilles dim-4 mu term) and forbids bare mu, SH_uH_d, dim-3/4 RPV, and dim-5 proton decay; bare L H_u has Q'=+27 != 0 (requires higher-order singlet insertion in 0903.1631).",
+      "operators": {
+        "HuHd": -6,
+        "LEcHd": 0,
+        "LHu": 27,
+        "LHu_S9": 0,
+        "LLEc": 33,
+        "LQDc": 33,
+        "QDcHd": 0,
+        "QQQL": 2,
+        "QUcHu": 0,
+        "S2HuHd": 0,
+        "SHuHd": -3,
+        "UcDcDc": 37,
+        "UcUcDcEc": 10
+      }
+    },
+    "Morrissey_Wells_eq22": {
+      "A1": 0,
+      "A2": 0,
+      "A3": 0,
+      "A_cubic": 0,
+      "A_grav": 0,
+      "all_zero": true
+    }
+  },
+  "su5_a1_and_mw_eq15_audit": {
+    "a1_10_coeff": 15,
+    "a1_5bar_coeff": 5,
+    "a1_color_coeff": "2*Dp",
+    "a1_weak_coeff": "3*Lp",
+    "mw_eq15_A2_diff": "-3*d - e - 3*hd + hu",
+    "mw_eq15_A2_mssm_per_gen": "-hd - hu",
+    "note": "Morrissey-Wells Eq. (15) writes ng*(q+u+l+e) for SU(2)^2 U(1)_X, which actually equals -ng*(hu+hd), NOT the true doublet trace ng*(3q+l) = ng*(-3d-e-4hd)! For SU(5)-compatible charges (q=u=e, l=d) both coincide (= ng*(3q+l)), so their Eq. (18) holds, and for universal SU(5) exotics 2A3=2A2=6A1=0 STILL forces s=M=0!",
+    "true_A2_mssm_per_gen": "-3*d - e - 4*hd"
+  },
+  "theorem": "T1",
+  "title": "Exact anomaly-free classification of family-universal gauged U(1)' origins of mu, leptophobia/kinetic-mixing trace, E6/CMS-2026 verification, and 1-loop Landau-pole ceilings"
+}

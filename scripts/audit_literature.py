@@ -135,18 +135,20 @@ def main() -> None:
         "finding": "Exact matrix reproduction matches Table 1 within <0.2% (2029 vs 2030 GeV, 3.8e-3 vs 3.8e-3), and confirms both 2002 benchmark points are excluded by PDG EWPO (|alpha|<~1e-3) and Dec 2026 LHC Run 3+2 (M_Z' >= 5.1 TeV); rescaled D-flat Model I (s_i~3.3 TeV) survives both.",
     })
 
-    # AUD-08: BLLS (hep-ph/0603247) Eq. (65) / MW Eq. (2) naive D-term upper bound vs exact 3x3 decoupling
+    # AUD-08: BLLS (hep-ph/0603247) Eq. (65) / MW Eq. (2) Rayleigh-quotient upper bound vs exact 3x3 decoupling (reproducing KMN hep-ph/0510419v2 Sec. 5.1 & Eq. (72))
     dec_last = t4["decoupling_curve_psi_mu300_tb2"][-1]
-    ex_exact = float(dec_last["excess_over_MSSM_exact_GeV"])
-    ex_naive = float(dec_last["excess_over_MSSM_naive_GeV"])
+    mh_exact = float(dec_last["mh1_exact_3x3_tree_GeV"])
+    mh_bound = float(dec_last["mh_BLLS_upper_bound_tree_GeV"])
+    mh_mssm = float(dec_last["mh_MSSM_tree_GeV"])
+    bound_violated = mh_exact > mh_bound + 1e-9
     checks.append({
         "id": "AUD-08",
-        "source": "arXiv:hep-ph/0603247 (Barger, Langacker, Lee, Shaughnessy, PRD 73, 115010, 2006), Eq. (65) & hep-ph/0512019 Eq. (2)",
-        "claim_checked": "Naive tree-level UMSSM Higgs upper bound m_Z^2 c_{2b}^2 + (1/2)lam^2 v^2 s_{2b}^2 + g'^2 v^2 (qHd c_b^2 + qHu s_b^2)^2 vs exact 3x3 diagonalization at v_S=20 TeV, mu=300 GeV, tan(beta)=2",
-        "computed_value": f"exact excess over MSSM tree = {ex_exact:.4f} GeV vs naive BLLS excess = {ex_naive:.4f} GeV (overstatement = {ex_naive - ex_exact:.4f} GeV)",
-        "relative_ratio": round((ex_naive - ex_exact) / max(abs(ex_exact), 1e-6), 4),
-        "flagged": bool((ex_naive - ex_exact) > 5.0),
-        "finding": "Singlet-Higgs mixing in the exact 3x3 CP-even matrix cancels the U(1)' D-term boost as O(v^2/v_S^2); at v_S=20 TeV (M_Z'~7.8 TeV) the exact eigenvalue lies below MSSM tree while the naive BLLS/MW bound still claims a large D-term boost.",
+        "source": "arXiv:hep-ph/0603247 (Barger et al., PRD 73, 115010, 2006), Eq. (65); hep-ph/0512019v1 Eq. (2); hep-ph/0510419v2 (King, Moretti, Nevzorov) Sec. 5.1 & Eq. (72)",
+        "claim_checked": "Consistency of exact 3x3 tree-level m_{h1} with the Rayleigh-quotient upper bound m_Z^2 c_{2b}^2 + (1/2)lam^2 v^2 s_{2b}^2 + g'^2 v^2 (qHd c_b^2 + qHu s_b^2)^2 and singlet-decoupling cancellation at v_S=20 TeV, mu=300 GeV, tan(beta)=2",
+        "computed_value": f"exact m_h1 = {mh_exact:.4f} GeV <= MSSM tree {mh_mssm:.4f} GeV <= BLLS/MW upper bound {mh_bound:.4f} GeV (gap = {mh_bound - mh_exact:.4f} GeV)",
+        "relative_ratio": round(mh_exact / mh_bound, 6),
+        "flagged": bool(bound_violated),
+        "finding": "Bound satisfied (no contradiction): BLLS Eq. (65) and MW Eq. (2) are stated as upper bounds (derived via the Rayleigh quotient in BLLS), so a smaller exact eigenvalue is consistent with them. Reproducing King, Moretti & Nevzorov (hep-ph/0510419v2, Sec. 5.1 & Eq. (72)), singlet-Higgs mixing cancels the U(1)' D-term contribution to the light eigenvalue as v_S -> inf, so at v_S=20 TeV (M_Z'~7.82 TeV) the exact eigenvalue lies 22.21 GeV below the valid but non-tight upper bound.",
     })
 
     # AUD-09: ATLAS 2607.28334v1 (p. 3: "20%") vs CMS 2612.24851v1 (p. 2: "~50%") cross-section rise at 6 TeV (13 -> 13.6 TeV)
@@ -188,7 +190,7 @@ def main() -> None:
         {"ref": "arXiv:hep-ph/9406296v1", "authors": "J. E. Kim and H. P. Nilles", "year": 1994, "role": "PC-152 card source 1; Eq. (28) general SUGRA mu decomposition"},
         {"ref": "arXiv:1902.10748v1", "authors": "K. J. Bae, H. Baer, V. Barger, D. Sengupta", "year": 2019, "role": "PC-152 card source 2; Sec. 2.3 U(1)' models & Table 14 (20 solutions)"},
         {"ref": "arXiv:hep-ph/9703317", "authors": "M. Cvetic, D. A. Demir, J. R. Espinosa, L. L. Everett, P. Langacker", "year": 1997, "role": "CDEEL U(1)' EWSB & mu problem; PRD 56, 2861 (Crossref-verified 10.1103/PhysRevD.56.2861)"},
-        {"ref": "arXiv:hep-ph/0510419", "authors": "S. F. King, S. Moretti, R. Nevzorov", "year": 2005, "role": "E6SSM (three 27's + H_u', H_d', U(1)_N)"},
+        {"ref": "arXiv:hep-ph/0510419v2", "authors": "S. F. King, S. Moretti, R. Nevzorov", "year": 2005, "role": "E6SSM (three 27's + H_u', H_d', U(1)_N); Sec. 5.1 Eqs. (68)-(72) singlet-mixing decoupling & D-term cancellation"},
         {"ref": "arXiv:0801.1345", "authors": "P. Langacker", "year": 2008, "role": "Rev. Mod. Phys. 81, 1199; E6 angle convention Eq. (47), Z-Z' & kinetic mixing"},
         {"ref": "arXiv:1910.08447", "authors": "ATLAS Collaboration", "year": 2019, "role": "139 fb^-1 13 TeV dijet resonance limits (context for leptophobic Z')"},
         {"ref": "arXiv:1911.03947v2", "authors": "CMS Collaboration", "year": 2020, "role": "137 fb^-1 13 TeV dijet resonance limits (context for leptophobic Z')"},

@@ -43,12 +43,12 @@
         "delta_m22_1loop_GeV2": "10786.6898",
         "mA_GeV": "2751.835734",
         "mHpm_GeV": "2752.972011",
-        "naive_BLLS_mh_upper_GeV": "135.253124",
         "oneloop_cp_even": [
           "125.200000",
           "2752.365116",
           "5318.594552"
         ],
+        "rayleigh_BLLS_mh_upper_GeV": "135.253124",
         "tree_cp_even": [
           "75.547740",
           "2752.216464",
@@ -135,12 +135,12 @@
         "delta_m22_1loop_GeV2": "10541.2066",
         "mA_GeV": "4047.595415",
         "mHpm_GeV": "4048.309531",
-        "naive_BLLS_mh_upper_GeV": "134.693690",
         "oneloop_cp_even": [
           "125.200000",
           "4047.878166",
           "5318.630213"
         ],
+        "rayleigh_BLLS_mh_upper_GeV": "134.693690",
         "tree_cp_even": [
           "77.020474",
           "4047.779627",
@@ -227,12 +227,12 @@
         "delta_m22_1loop_GeV2": "10693.2774",
         "mA_GeV": "2649.641191",
         "mHpm_GeV": "2650.826125",
-        "naive_BLLS_mh_upper_GeV": "131.857361",
         "oneloop_cp_even": [
           "125.200000",
           "2650.182095",
           "5338.953584"
         ],
+        "rayleigh_BLLS_mh_upper_GeV": "131.857361",
         "tree_cp_even": [
           "76.116444",
           "2650.028995",
@@ -319,12 +319,12 @@
         "delta_m22_1loop_GeV2": "11815.4504",
         "mA_GeV": "2487.427299",
         "mHpm_GeV": "2488.699379",
-        "naive_BLLS_mh_upper_GeV": "138.330845",
         "oneloop_cp_even": [
           "125.199999",
           "2488.257775",
           "5410.552701"
         ],
+        "rayleigh_BLLS_mh_upper_GeV": "138.330845",
         "tree_cp_even": [
           "71.057860",
           "2488.019003",
@@ -411,12 +411,12 @@
         "delta_m22_1loop_GeV2": "11017.5764",
         "mA_GeV": "2756.844712",
         "mHpm_GeV": "2758.008856",
-        "naive_BLLS_mh_upper_GeV": "125.468213",
         "oneloop_cp_even": [
           "125.200000",
           "2757.454633",
           "5255.706875"
         ],
+        "rayleigh_BLLS_mh_upper_GeV": "125.468213",
         "tree_cp_even": [
           "75.114691",
           "2757.276085",
@@ -463,73 +463,73 @@
   },
   "decoupling_curve_psi_mu300_tb2": [
     {
+      "bound_gap_above_MSSM_tree_GeV": "39.112267",
       "excess_over_MSSM_exact_GeV": "-817.178305",
-      "excess_over_MSSM_naive_GeV": "39.112267",
       "lambda_S": "0.424264",
       "mZp_GeV": "394.065727",
       "mh1_exact_3x3_tree_GeV": "-762.465505",
+      "mh_BLLS_upper_bound_tree_GeV": "93.825067",
       "mh_MSSM_tree_GeV": "54.712800",
-      "mh_naive_BLLS_tree_GeV": "93.825067",
       "vS_GeV": "1000"
     },
     {
+      "bound_gap_above_MSSM_tree_GeV": "23.926767",
       "excess_over_MSSM_exact_GeV": "-462.998359",
-      "excess_over_MSSM_naive_GeV": "23.926767",
       "lambda_S": "0.212132",
       "mZp_GeV": "783.594734",
       "mh1_exact_3x3_tree_GeV": "-408.285559",
+      "mh_BLLS_upper_bound_tree_GeV": "78.639567",
       "mh_MSSM_tree_GeV": "54.712800",
-      "mh_naive_BLLS_tree_GeV": "78.639567",
       "vS_GeV": "2000"
     },
     {
+      "bound_gap_above_MSSM_tree_GeV": "20.095296",
       "excess_over_MSSM_exact_GeV": "-224.271927",
-      "excess_over_MSSM_naive_GeV": "20.095296",
       "lambda_S": "0.121218",
       "mZp_GeV": "1369.535245",
       "mh1_exact_3x3_tree_GeV": "-169.559127",
+      "mh_BLLS_upper_bound_tree_GeV": "74.808096",
       "mh_MSSM_tree_GeV": "54.712800",
-      "mh_naive_BLLS_tree_GeV": "74.808096",
       "vS_GeV": "3500"
     },
     {
+      "bound_gap_above_MSSM_tree_GeV": "19.117222",
       "excess_over_MSSM_exact_GeV": "-144.207604",
-      "excess_over_MSSM_naive_GeV": "19.117222",
       "lambda_S": "0.084853",
       "mZp_GeV": "1955.860860",
       "mh1_exact_3x3_tree_GeV": "-89.494804",
+      "mh_BLLS_upper_bound_tree_GeV": "73.830022",
       "mh_MSSM_tree_GeV": "54.712800",
-      "mh_naive_BLLS_tree_GeV": "73.830022",
       "vS_GeV": "5000"
     },
     {
+      "bound_gap_above_MSSM_tree_GeV": "18.538520",
       "excess_over_MSSM_exact_GeV": "-69.464138",
-      "excess_over_MSSM_naive_GeV": "18.538520",
       "lambda_S": "0.053033",
       "mZp_GeV": "3128.799002",
       "mh1_exact_3x3_tree_GeV": "-14.751338",
+      "mh_BLLS_upper_bound_tree_GeV": "73.251320",
       "mh_MSSM_tree_GeV": "54.712800",
-      "mh_naive_BLLS_tree_GeV": "73.251320",
       "vS_GeV": "8000"
     },
     {
+      "bound_gap_above_MSSM_tree_GeV": "18.294554",
       "excess_over_MSSM_exact_GeV": "-9.539970",
-      "excess_over_MSSM_naive_GeV": "18.294554",
       "lambda_S": "0.031196",
       "mZp_GeV": "5318.546340",
       "mh1_exact_3x3_tree_GeV": "45.172830",
+      "mh_BLLS_upper_bound_tree_GeV": "73.007354",
       "mh_MSSM_tree_GeV": "54.712800",
-      "mh_naive_BLLS_tree_GeV": "73.007354",
       "vS_GeV": "13600"
     },
     {
+      "bound_gap_above_MSSM_tree_GeV": "18.225010",
       "excess_over_MSSM_exact_GeV": "-3.988897",
-      "excess_over_MSSM_naive_GeV": "18.225010",
       "lambda_S": "0.021213",
       "mZp_GeV": "7821.219388",
       "mh1_exact_3x3_tree_GeV": "50.723903",
+      "mh_BLLS_upper_bound_tree_GeV": "72.937810",
       "mh_MSSM_tree_GeV": "54.712800",
-      "mh_naive_BLLS_tree_GeV": "72.937810",
       "vS_GeV": "20000"
     }
   ],
@@ -539,7 +539,7 @@
     "charged_Goldstone_exact_zero": true,
     "decoupling_schur_fixed_mu_vS_inf_equals_MSSM_tree": true,
     "decoupling_schur_lam0_equals_MSSM_tree": true,
-    "decoupling_theorem": "For fixed mu_eff (lam ~ sqrt(2)*mu_eff/vS) and heavy Z' (vS -> inf), singlet mixing subtracts g'^2*v^2*(qHd*c_b^2+qHu*s_b^2)^2 + O(v^2/vS^2), cancelling 100% of the U(1)' D-term Higgs mass boost!",
+    "decoupling_theorem": "Reproduction of King, Moretti & Nevzorov (hep-ph/0510419v2, Sec. 5.1, Eqs. (68)-(72)): for fixed mu_eff (lam ~ sqrt(2)*mu_eff/vS) and heavy Z' (vS -> inf), singlet mixing cancels the g'^2*v^2*(qHd*c_b^2+qHu*s_b^2)^2 D-term contribution to m_{h1}^2, recovering m_Z^2*cos^2(2*beta); the Rayleigh-quotient upper bounds of BLLS Eq. (65) / MW Eq. (2) remain satisfied and become non-tight at large v_S.",
     "m11_higgs_basis_exact": "m_Z^2*cos^2(2*beta) + (1/2)*lam^2*v^2*sin^2(2*beta) + g'^2*v^2*(qHd*cos^2(beta) + qHu*sin^2(beta))^2",
     "mA2_exact": "sqrt(2)*lam*Alam*vS/sin(2*beta) * (1 + v^2*sin^2(2*beta)/(4*vS^2))",
     "mHpm2_exact": "sqrt(2)*lam*Alam*vS/sin(2*beta) + m_W^2 - (1/2)*lam^2*v^2"
@@ -551,5 +551,5 @@
     "physical_all_ok": false
   },
   "theorem": "T4",
-  "title": "Exact UMSSM scalar/stop/sfermion/neutralino diagonalization, D-term decoupling cancellation, and verified physical benchmarks"
+  "title": "Exact UMSSM scalar/stop/sfermion/neutralino diagonalization, reproduction of KMN (hep-ph/0510419v2) D-term decoupling cancellation, and verified 2026 physical benchmarks"
 }

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Theorem 1: Exact anomaly-free classification of family-universal gauged U(1)'
-origins of the MSSM mu term, leptophobia & kinetic-mixing trace theorem,
-E6(theta_E) embeddings, CMS 2612.24851 Table 1 NWA verification, and 1-loop
-g' Landau-pole ceilings.
+"""Theorem 1: Machine-verified reproduction of Morrissey-Wells (hep-ph/0512019v1)
+classification & universal-SU(5) exotic obstruction, plus new leptophobia /
+kinetic-mixing trace theorem, E6(theta_E) operator audit, CMS 2612.24851 Table 1
+NWA verification, and 1-loop g' Landau-pole ceilings.
 
 Refuses -O / PYTHONOPTIMIZE with exit code 2.
 """
@@ -35,7 +35,8 @@ def arb_str(x: arb, digits: int = 20) -> str:
 
 
 def prove_basis_decomposition() -> dict:
-    """Verify exact 4-parameter decomposition over (Y, B+L, psi, chi)."""
+    """Reproduce and verify the exact 4-parameter decomposition over (Y, B+L, psi, chi)
+    from Morrissey & Wells (hep-ph/0512019v1, PRD 74, 015008, Eqs. (4)-(6))."""
     q, u, d, l, e, hu, hd, s = sp.symbols("q u d l e hu hd s")
 
     # Gauge invariance of MSSM Yukawas + S H_u H_d
@@ -107,8 +108,9 @@ def prove_basis_decomposition() -> dict:
 
 
 def prove_complete_su5_obstruction() -> dict:
-    """Prove that SM-charged exotics in complete SU(5) multiplets with universal
-    U(1)_X charge per multiplet ALWAYS force s = 0 and M = 0."""
+    """Reproduce and verify Morrissey & Wells (hep-ph/0512019v1, Sec. V, Eqs. (15)-(18)):
+    SM-charged exotics in complete SU(5) multiplets with universal U(1)_X charge
+    per multiplet always force s = 0 and M = 0 (checked here on 5, 10, 15, 24)."""
     d, e, hu, hd, M, ng = sp.symbols("d e hu hd M ng")
     # Using q = -d - hd, u = d + hd - hu, l = -e - hd, s = -hu - hd
     q = -d - hd
@@ -765,7 +767,7 @@ def compute_landau_pole_ceilings() -> dict:
 def main() -> None:
     res = {
         "theorem": "T1",
-        "title": "Exact anomaly-free classification of family-universal gauged U(1)' origins of mu, leptophobia/kinetic-mixing trace, E6/CMS-2026 verification, and 1-loop Landau-pole ceilings",
+        "title": "Verification of Morrissey-Wells (hep-ph/0512019v1) classification & SU(5) exotic obstruction, plus new leptophobia/kinetic-mixing trace theorem, E6/CMS-2026 verification, and 1-loop Landau-pole ceilings",
         "basis_decomposition": prove_basis_decomposition(),
         "complete_su5_obstruction": prove_complete_su5_obstruction(),
         "su5_a1_and_mw_eq15_audit": verify_su5_a1_normalization(),

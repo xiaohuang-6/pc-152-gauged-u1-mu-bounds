@@ -21,21 +21,21 @@ All symbolic proofs are verified in `SymPy 1.14.0`, numerical certifications use
 
 (`scripts/prove_theorem_1.py`, `data/results_t1.json`)
 
-### 1.1 Four-parameter family-universal basis
+### 1.1 Four-parameter family-universal basis (reproduction of `hep-ph/0512019v1`, Eqs. (4)–(6))
 
-Consider any family-universal gauged $U(1)_X$ with charges $(q, u, d, l, e, h_u, h_d, s)$ for $(Q, U^c, D^c, L, E^c, H_u, H_d, S)$ permitting the MSSM Yukawa couplings and the dynamic $\mu$ operator:
+Following Morrissey and Wells (`hep-ph/0512019v1`, *Phys. Rev. D* 74, 015008 (2006), pp. 3–4, Eqs. (4)–(6)), consider any family-universal gauged $U(1)_X$ with charges $(q, u, d, l, e, h_u, h_d, s)$ for $(Q, U^c, D^c, L, E^c, H_u, H_d, S)$ permitting the MSSM Yukawa couplings and the dynamic $\mu$ operator:
 
 $$q + u + h_u = 0, \qquad q + d + h_d = 0, \qquad l + e + h_d = 0, \qquad s + h_u + h_d = 0.$$
 
-Solving gives $(q, u, l, s) = (-d - h_d,\; d + h_d - h_u,\; -e - h_d,\; -h_u - h_d)$. SymPy verifies identically (`basis_identity_residuals = 0` on all 8 fields) that every solution decomposes uniquely over $(Q_Y, Q_{B+L}, \hat{Q}_\psi = 2\sqrt{6}Q_\psi, \hat{Q}_\chi = 2\sqrt{10}Q_\chi)$:
+Solving gives $(q, u, l, s) = (-d - h_d,\; d + h_d - h_u,\; -e - h_d,\; -h_u - h_d)$. SymPy reproduces and machine-verifies identically (`basis_identity_residuals = 0` on all 8 fields) the unique decomposition of Morrissey & Wells Eq. (6) over $(Q_Y, Q_{B+L}, \hat{Q}_\psi = 2\sqrt{6}Q_\psi, \hat{Q}_\chi = 2\sqrt{10}Q_\chi)$:
 
 $$Q_X = \frac{2}{5}(-3d + e + 2h_u - 3h_d)\,Q_Y + \frac{1}{2}(-3d - e + h_u - 3h_d)\,Q_{B+L} - \frac{1}{4}(h_u + h_d)\,\hat{Q}_\psi + \frac{1}{20}(6d - 2e + h_u + h_d)\,\hat{Q}_\chi.$$
 
-Since $Q_X(H_u H_d) = h_u + h_d = -s = -4 c_{\hat{\psi}}$, the bare $\mu$ term is forbidden (and $S$ is protected) **if and only if** $c_{\hat{\psi}} \neq 0$.
+As shown in `hep-ph/0512019v1`, since $Q_X(H_u H_d) = h_u + h_d = -s = -4 c_{\hat{\psi}}$, the bare $\mu$ term is forbidden (and $S$ is protected) **if and only if** $c_{\hat{\psi}} \neq 0$.
 
-### 1.2 Complete-$SU(5)$ universal-charge exotic obstruction
+### 1.2 Complete-$SU(5)$ universal-charge exotic obstruction (reproduction of `hep-ph/0512019v1`, Sec. V)
 
-Let SM-charged exotics fall into *arbitrary* complete $SU(5)$ multiplets $r_a$ carrying a single $U(1)_X$ charge $Q_a$ per multiplet. Because $2S_2^{(3)}(r) = 2S_2^{(2)}(r) = \tfrac{6}{5}\sum_{r} d Y^2$ holds identically for every complete $SU(5)$ irrep (verified in SymPy: $\mathbf{5} \mapsto (1,1,5)$, $\mathbf{10} \mapsto (3,3,15)$, $\mathbf{15} \mapsto (7,7,35)$, $\mathbf{24} \mapsto (10,10,50)$), letting $M = \sum_a 2S_2(r_a) Q_a$, the three mixed SM–$U(1)_X$ anomalies are:
+Reproducing Morrissey and Wells (`hep-ph/0512019v1`, Sec. V, pp. 5–7, Eqs. (15)–(18)), let SM-charged exotics fall into *arbitrary* complete $SU(5)$ multiplets $r_a$ carrying a single $U(1)_X$ charge $Q_a$ per multiplet. Because $2S_2^{(3)}(r) = 2S_2^{(2)}(r) = \tfrac{6}{5}\sum_{r} d Y^2$ holds identically for every complete $SU(5)$ irrep (explicitly verified in SymPy for $\mathbf{5} \mapsto (1,1,5)$, $\mathbf{10} \mapsto (3,3,15)$, $\mathbf{15} \mapsto (7,7,35)$, $\mathbf{24} \mapsto (10,10,50)$), letting $M = \sum_a 2S_2(r_a) Q_a$, the three mixed SM–$U(1)_X$ anomalies are:
 
 $$\begin{aligned}
 2A_3 &= n_g(2q + u + d) + M = M - n_g(h_u + h_d) = 0,\\
@@ -43,9 +43,11 @@ $$\begin{aligned}
 6A_1 &= n_g(q + 8u + 2d + 3l + 6e) + 3(h_u + h_d) + 5M = 0.
 \end{aligned}$$
 
-Solving this exact linear system for $(M, h_u, h_d)$ yields **$s = -(h_u + h_d) \equiv 0$ and $M \equiv 0$** identically for all $n_g \neq 0$. (Audit note `AUD-04`: Morrissey & Wells `hep-ph/0512019v1` Eq. (15) prints $n_g(q+u+l+e) + h_+ + M = 0$ for $A_2$, which equals $-n_g(h_u+h_d) + h_+ + M$ rather than the true doublet trace $n_g(3q+l) + h_+ + M$; the difference per generation is $-3d - e - 3h_d + h_u$, which vanishes on $SU(5)$-compatible charges $q=u=e,\; l=d$, leaving their Eq. (18) and no-go conclusion intact.)
+Solving this exact linear system for $(M, h_u, h_d)$ reproduces the Morrissey–Wells no-go result: **$s = -(h_u + h_d) \equiv 0$ and $M \equiv 0$** identically for all $n_g \neq 0$. (Audit note `AUD-04`: Morrissey & Wells `hep-ph/0512019v1` Eq. (15) prints $n_g(q+u+l+e) + h_+ + M = 0$ for $A_2$, which equals $-n_g(h_u+h_d) + h_+ + M$ rather than the true doublet trace $n_g(3q+l) + h_+ + M$; the difference per generation is $-3d - e - 3h_d + h_u$, which vanishes on $SU(5)$-compatible charges $q=u=e,\; l=d$, leaving their Eq. (18) and no-go conclusion intact.)
 
-Allowing **non-universal** charges within one exotic $\mathbf{5}\oplus\bar{\mathbf{5}}$ pair ($D_+ = D + \bar{D}$, $L_+ = L + \bar{L}$) with $SU(5)$-compatible MSSM matter ($q=u=e$, $l=d$) gives for $n_g = 3$: $s = -L_+/2$, $D_+ = \tfrac{3}{2}L_+$, and mandatory intra-multiplet splitting $D_+ - L_+ = L_+/2 \neq 0$.
+Likewise reproducing Morrissey & Wells Sec. V.A–V.B (Eq. (18)), allowing **non-universal** charges within one exotic $\mathbf{5}\oplus\bar{\mathbf{5}}$ pair ($D_+ = D + \bar{D}$, $L_+ = L + \bar{L}$) with $SU(5)$-compatible MSSM matter ($q=u=e$, $l=d$) gives for $n_g = 3$: $s = -L_+/2$, $D_+ = \tfrac{3}{2}L_+$, and mandatory intra-multiplet splitting $D_+ - L_+ = L_+/2 \neq 0$.
+
+*Scope of new contributions in Theorem 1:* §§1.1–1.2 are machine-verified reproductions of `hep-ph/0512019v1` (plus the non-$SU(5)$ `AUD-04` check on Eq. (15) and explicit Dynkin verification up to $\mathbf{24}$). The **new** additions in Theorem 1 are §1.3 (complete minimal leptophobic $+ \mathbf{5}\oplus\bar{\mathbf{5}}$ anomaly classification and closed-form $\operatorname{Tr}(YQ')$, $\operatorname{Tr}(YQ'^2)$ traces) and §1.4 (symbolic $E_6(\theta_E)$ operator/proton-safety scan, exact rational $c_u/c_d$, Dec 2026 CMS `2612.24851v1` Table 1 verification, `1902.10748` Tables 3–4 audit, and 80-dps evaluation of the MW Eq. (14) Landau-pole ceiling for $3\times\mathbf{27}$ and $E_6$SSM).
 
 ### 1.3 Exact leptophobia and 1-loop kinetic-mixing trace theorem
 
@@ -137,7 +139,9 @@ In any minimal single-singlet UMSSM ($M_{Z',S}^2 = g'^2 q_S^2 v_S^2 = M_{Z'}^2 -
 
 From the exact Hessian of $V = V_F + V_D^{\mathrm{SM}} + V_D' + V_{\mathrm{soft}}$ after eliminating $(m_{H_d}^2, m_{H_u}^2, m_S^2)$ via the three exact tadpoles:
 - **Exact Goldstones:** CP-odd $\mathcal{M}_P^2$ annihilates $(v_d,-v_u,0)^T$ and $(q_{H_d}v_d, q_{H_u}v_u, q_S v_S)^T$ (numerical residuals $\le 8.8\times 10^{-75}\text{ GeV}^2$), with single physical mass-squared $m_A^2 = \frac{\sqrt{2}\lambda_S A_\lambda v_S}{\sin 2\beta}(1 + \frac{v^2}{4v_S^2}\sin^2 2\beta)$. Charged $\mathcal{M}_\pm^2$ annihilates $(v_d,-v_u)^T$ with $m_{H^\pm}^2 = \frac{\sqrt{2}\lambda_S A_\lambda v_S}{\sin 2\beta} + m_W^2 - \frac{1}{2}\lambda_S^2 v^2$.
-- **Exact D-term Decoupling Cancellation Theorem:** In the Higgs basis $u_h = (c_\beta, s_\beta, 0)^T$, the diagonal entry reproduces BLLS Eq. (65) / MW Eq. (2), $m_Z^2 c_{2\beta}^2 + \tfrac{1}{2}\lambda_S^2 v^2 s_{2\beta}^2 + g'^2 v^2 (q_{H_d}c_\beta^2 + q_{H_u}s_\beta^2)^2$. However, taking the exact Schur complement $M_{11}^{\mathrm{hb}} - (M_{13}^{\mathrm{hb}})^2/M_{33}$ as $v_S \to \infty$ (both at $\lambda_S = 0$ and at fixed $\mu_{\mathrm{eff}} = \lambda_S v_S/\sqrt{2}$ and fixed $m_A$) **subtracts the entire $g'^2 v^2(q_{H_d}c_\beta^2 + q_{H_u}s_\beta^2)^2$ term identically**, returning the pure MSSM tree bound $m_Z^2 \cos^2 2\beta$. Numerically in $U(1)_\psi$ ($\mu_{\mathrm{eff}}=300\text{ GeV}$, $\tan\beta=2$, $m_A=3\text{ TeV}$, $v_S=20\text{ TeV}$, $M_{Z'}=7.82\text{ TeV}$), exact 3×3 gives **`50.72 GeV`** (`-3.99 GeV` relative to MSSM tree `54.71 GeV`) while naive BLLS gives **`72.94 GeV`** (`+22.21 GeV` overstatement; `AUD-08`).
+- **D-term Decoupling Cancellation (reproduction of `hep-ph/0510419v2`, Sec. 5.1, Eqs. (68)–(72)):** In the Higgs basis $u_h = (c_\beta, s_\beta, 0)^T$, the diagonal entry $M_{11}^{\mathrm{hb}} = m_Z^2 c_{2\beta}^2 + \tfrac{1}{2}\lambda_S^2 v^2 s_{2\beta}^2 + g'^2 v^2 (q_{H_d}c_\beta^2 + q_{H_u}s_\beta^2)^2$ gives the **valid Rayleigh-quotient upper bound** of Barger, Langacker, Lee, and Shaughnessy (BLLS, `hep-ph/0603247`, p. 18, Eqs. (60)–(65)) and Morrissey & Wells (`hep-ph/0512019v1`, p. 2, Eq. (2)). Reproducing the singlet-mixing decoupling result of King, Moretti, and Nevzorov (KMN, `hep-ph/0510419v2`, Sec. 5.1, pp. 32–33: Sec. 5.1.1 Eqs. (68)–(69) for $\lambda_S \to 0, v_S \to \infty$ and Sec. 5.1.2 Eqs. (70) & (72) for $\lambda_S \gtrsim g_1'$), taking the exact Schur complement $M_{11}^{\mathrm{hb}} - (M_{13}^{\mathrm{hb}})^2/M_{33}$ as $v_S \to \infty$ (verified in SymPy both at $\lambda_S = 0$ and at fixed $\mu_{\mathrm{eff}} = \lambda_S v_S/\sqrt{2}$ and fixed $m_A$) **cancels the entire $g'^2 v^2(q_{H_d}c_\beta^2 + q_{H_u}s_\beta^2)^2$ term identically** (in KMN Eq. (72), expanding the subtracted square cancels the $g_1'^2 v^2(\tilde{Q}_1 c_\beta^2 + \tilde{Q}_2 s_\beta^2)^2$ term with exact coefficient `0`), recovering the pure MSSM tree bound $m_Z^2 \cos^2 2\beta$. Numerically in $U(1)_\psi$ ($\mu_{\mathrm{eff}}=300\text{ GeV}$, $\tan\beta=2$, $m_A=3\text{ TeV}$, $v_S=20\text{ TeV}$, $M_{Z'}=7.82\text{ TeV}$; note $M_{33} > M_{22} \gg M_{11}$, evaluated by exact 3×3 diagonalization), the exact eigenvalue is **`50.72 GeV`** (`-3.99 GeV` relative to MSSM tree `54.71 GeV`), strictly satisfying the valid BLLS/MW upper bound of **`72.94 GeV`** (`50.72 <= 54.71 <= 72.94 GeV`; `22.21 GeV` gap illustrating non-tightness at large $v_S$, `AUD-08`). BLLS explicitly note that Eq. (65) is a Rayleigh-quotient upper bound and that mixing lowers the lightest Higgs mass; the smaller exact eigenvalue therefore does **not** contradict BLLS Eq. (65) or MW Eq. (2).
+
+*Reproduced vs. new in Theorem 4:* The singlet-mixing D-term cancellation reproduces KMN (`hep-ph/0510419v2`, Sec. 5.1 & Eq. (72)). What is **new** here is (i) the SymPy-verified exact Hessian and fixed-$(\mu_{\mathrm{eff}}, m_A)$ decoupling check, (ii) the 2026-scale quantitative curve ($v_S = 1\text{–}20\text{ TeV}$, $M_{Z'} = 0.39\text{–}7.82\text{ TeV}$) documenting how non-tight the valid BLLS/MW upper bound becomes, and (iii) the five Dec-2026-viable, tachyon-free, vacuum-deeper benchmarks (`BM1`–`BM5`, cross-checked in ISO C++17) plus the explicit $U(1)_S$ tachyonic counterexample.
 
 ### Five Verified Physical, Tachyon-Free, Vacuum-Deeper Benchmarks
 
@@ -179,7 +183,7 @@ From Theorem 1's unique solution $(q, u, d, h_u, h_d, D_+, L_+) = (s/3, 2s/3, -s
 
 ## Dynamic Primary-Source Audit (`data/audit_report.json`)
 
-`10` `checked_by_calculation` entries (`7` programmatically flagged, zero hardcoded pass booleans) + `14` `manual_reading_only` entries:
+`10` `checked_by_calculation` entries (`6` programmatically flagged, `4` unflagged PASS, zero hardcoded pass booleans) + `14` `manual_reading_only` entries:
 
 | ID | Status | Summary |
 | --- | :---: | --- |
@@ -190,9 +194,20 @@ From Theorem 1's unique solution $(q, u, d, h_u, h_d, D_+, L_+) = (s/3, 2s/3, -s
 | `AUD-05` | PASS | `1902.10748v1` Table 3 (CDEEL) = exact $E_6$ $U(1)_N$, anomalies cancelled by $3(P,P^c)+2(H_u',H_d')$. |
 | `AUD-06` | **FLAG** | `1902.10748v1` Table 4 (HPT `0903.1631`): $Q'(S^2 H_u H_d)=0$, bare $Q'(L H_u)=+27$ (requires $S^{*9}$ insertion). |
 | `AUD-07` | **FLAG** | `0205001v1` Table 1 reproduced (`2028.7` vs `2030`, `3.822e-3` vs `3.8e-3`); both models excluded by EWPO & LHC 2026. |
-| `AUD-08` | **FLAG** | BLLS `0603247` Eq. (65) / MW Eq. (2) overstates tree $m_{h_1}$ by `22.21 GeV` at $v_S=20\text{ TeV}$ vs exact 3×3 decoupling. |
+| `AUD-08` | PASS | Bound satisfied (no contradiction): exact 3×3 `50.72 GeV <=` MSSM tree `54.71 GeV <=` BLLS `0603247` Eq. (65) / MW `0512019v1` Eq. (2) Rayleigh-quotient upper bound `72.94 GeV` (`22.21 GeV` non-tightness gap at $v_S=20\text{ TeV}$, reproducing KMN `0510419v2` Sec. 5.1 & Eq. (72) D-term cancellation). |
 | `AUD-09` | **FLAG** | ATLAS `2607.28334v1` (p. 3: `+20%`, LO `NNPDF2.3lo`) vs CMS `2612.24851v1` (p. 2: `+50%`, NLO `NNPDF4.0`) at $M_{Z'}=6\text{ TeV}$ (`2.50x` ratio; $(1-x)^{10}$ heuristic `+44.9%`). |
 | `AUD-10` | PASS | Run 2+3 limit ordering consistent with CMS/ATLAS Run 3 luminosity ratio (`283/165 = 1.72x`). |
+
+## Summary: Reproduced Literature Results vs. New Contributions
+
+| Component | Reproduced / Prior Source | New Contribution in This Submission |
+| --- | --- | --- |
+| **T1 §§1.1–1.2** | Morrissey & Wells (`hep-ph/0512019v1`, Eqs. (4)–(6) and Sec. V Eqs. (15)–(18)): 4-parameter basis, universal-`SU(5)` no-go (`s=M=0`), non-universal `5+5bar` relation | Machine-verified SymPy check; explicit Dynkin triples up to `24`; non-`SU(5)` `A_2` note (`AUD-04`) |
+| **T1 §§1.3–1.4** | MW Eq. (14) Landau ceiling (`~2.4`), `E_6` charges (`0801.1345`), CMS `2612.24851v1` Table 1 | Unique minimal leptophobic `+ 5+5bar` solution and closed-form `Tr(YQ')`, `Tr(YQ'^2)`; symbolic `E_6(theta_E)` operator/proton-safety scan; exact `c_u/c_d`; LO NWA check of Dec 2026 CMS Table 1 (`<=1.26%`); `1902.10748` Tables 3–4 audit; 80-dps `g'_max` for `3x27` / `E_6`SSM |
+| **T2** | 3×3 kinetic-mixing framework (`0801.1345`, `0803.0765v1`), PDG 2024 EWPO | 80-dps Arb `det_err <= 1e-75`; Cohen–Pierce Eqs. (8)–(9) erratum (`AUD-01`); exact `chi` cancellation in `Q'_{Hu}+Q'_{Hd}`; blind-spot manifold; EWPO vs Dec 2026 LHC (`5.0–5.1 TeV`) |
+| **T3** | Standard 1-loop MSSM/UMSSM RGE structure | Dec 2026 LHC-anchored `v_S^min`, `lambda_S^max(Delta_EW^mu <= 30)`, F-term ceiling (`<=0.24 GeV`), universal D-term sum rule & charge-optimal floor, sfermion tachyon floors, coupled RG `lambda_S^max(M_Z)` |
+| **T4** | King, Moretti & Nevzorov (`hep-ph/0510419v2`, Sec. 5.1, Eqs. (68)–(72)) D-term decoupling cancellation; BLLS (`0603247` Eq. (65)) & MW (`0512019v1` Eq. (2)) upper bounds | SymPy Hessian & Goldstone verification, fixed-`(mu_eff, m_A)` decoupling check, 2026-scale curve (`v_S=1–20 TeV`) quantifying bound non-tightness, 5 Dec-2026-viable benchmarks (`BM1`–`BM5`, C++17 cross-checked) + `U(1)_S` tachyon counterexample |
+| **T5** | Erler–Langacker–Li (`hep-ph/0205001v1`) Table 1 (`<0.2%` reproduction) | 2026 exclusion audit; D-flat 2026-viable `sMSSM` Model I point (`1.44%` D-flatness ceiling); leptophobic `+ 5+5bar` kinetic-mixing RG growth & `(D_-,L_-)=(-11s,16s)` Landau-pole collapse to `301.6 GeV` |
 
 ## Honest Scope and Limitations
 

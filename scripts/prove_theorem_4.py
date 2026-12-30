@@ -3,10 +3,12 @@
 (1 Goldstone), 2x2 stop/sbottom/stau (full SU(2)xU(1)_YxU(1)' D-terms), and
 6x6 neutralino / 2x2 chargino mass matrices in the minimal UMSSM.
 
-Proves exact singlet-decoupling cancellation of the celebrated U(1)' D-term
-Higgs-mass boost as v_S -> infinity, and constructs 5 fully physical,
-tachyon-free, vacuum-stable benchmark points satisfying Dec 2026 LHC Run 3+2
-Z' limits, EWPO |theta_{ZZ'}| < 1e-3, and m_{h1} = 125.20 +- 0.30 GeV.
+Reproduces the singlet-decoupling cancellation of the U(1)' D-term Higgs-mass
+contribution (King, Moretti & Nevzorov, hep-ph/0510419v2, Sec. 5.1, Eqs. (68)-(72))
+alongside the Rayleigh-quotient upper bounds of Barger et al. (hep-ph/0603247,
+Eq. (65)) and Morrissey & Wells (hep-ph/0512019v1, Eq. (2)), and constructs 5 fully
+physical, tachyon-free, vacuum-stable benchmark points satisfying Dec 2026 LHC
+Run 3+2 Z' limits, EWPO |theta_{ZZ'}| < 1e-3, and m_{h1} = 125.20 +- 0.30 GeV.
 
 Refuses -O / PYTHONOPTIMIZE with exit code 2.
 """
@@ -205,7 +207,7 @@ def prove_scalar_matrices_and_decoupling_symbolic() -> dict:
         "m11_higgs_basis_exact": "m_Z^2*cos^2(2*beta) + (1/2)*lam^2*v^2*sin^2(2*beta) + g'^2*v^2*(qHd*cos^2(beta) + qHu*sin^2(beta))^2",
         "decoupling_schur_lam0_equals_MSSM_tree": True,
         "decoupling_schur_fixed_mu_vS_inf_equals_MSSM_tree": True,
-        "decoupling_theorem": "For fixed mu_eff (lam ~ sqrt(2)*mu_eff/vS) and heavy Z' (vS -> inf), singlet mixing subtracts g'^2*v^2*(qHd*c_b^2+qHu*s_b^2)^2 + O(v^2/vS^2), cancelling 100% of the U(1)' D-term Higgs mass boost!",
+        "decoupling_theorem": "Reproduction of King, Moretti & Nevzorov (hep-ph/0510419v2, Sec. 5.1, Eqs. (68)-(72)): for fixed mu_eff (lam ~ sqrt(2)*mu_eff/vS) and heavy Z' (vS -> inf), singlet mixing cancels the g'^2*v^2*(qHd*c_b^2+qHu*s_b^2)^2 D-term contribution to m_{h1}^2, recovering m_Z^2*cos^2(2*beta); the Rayleigh-quotient upper bounds of BLLS Eq. (65) / MW Eq. (2) remain satisfied and become non-tight at large v_S.",
     }
 
 
@@ -382,8 +384,8 @@ def eval_benchmark(name: str, q_dict: dict[str, mp.mpf], gp_val: mp.mpf,
 
     MS_1l = mp.matrix([[M11, M12, M13], [M12, M22 + dm22_1loop, M23], [M13, M23, M33]])
     eigs_1l = sorted(mp.eigsy(MS_1l, eigvals_only=True))
-    # Naive BLLS Eq. (65) upper bound on m_h1^2 (+ dm22_1loop * sb^2):
-    mh_naive_blls_sq = (
+    # Rayleigh-quotient upper bound from BLLS Eq. (65) (+ dm22_1loop * sb^2):
+    mh_blls_upper_sq = (
         mZ_exp ** 2 * c2b ** 2
         + mp.mpf("0.5") * lam_val ** 2 * v ** 2 * s2b ** 2
         + gp_val ** 2 * v ** 2 * (qHd * cb ** 2 + qHu * sb ** 2) ** 2
@@ -514,7 +516,7 @@ def eval_benchmark(name: str, q_dict: dict[str, mp.mpf], gp_val: mp.mpf,
             "cp_odd_goldstone_max_abs_GeV2": f"{float(max(abs(mp_eigs[0]), abs(mp_eigs[1]))):.3e}",
             "mA_GeV": f"{float(mp.sqrt(mA_sq)):.6f}",
             "mHpm_GeV": f"{float(mp.sqrt(mHpm_sq)):.6f}",
-            "naive_BLLS_mh_upper_GeV": f"{float(mp.sqrt(mh_naive_blls_sq)):.6f}",
+            "rayleigh_BLLS_mh_upper_GeV": f"{float(mp.sqrt(mh_blls_upper_sq)):.6f}",
             "MSSM_1loop_mh_upper_GeV": f"{float(mp.sqrt(mh_mssm_bound_sq)):.6f}",
             "delta_m22_1loop_GeV2": f"{float(dm22_1loop):.4f}",
         },
@@ -625,7 +627,7 @@ def main() -> None:
         benchmarks[nm] = bm
 
     # Decoupling curve for U(1)_psi (fixed mu = 300 GeV, tan(beta) = 2, varying vS from 1 to 20 TeV!)
-    # Compare exact tree-level 3x3 m_h1 vs naive BLLS Eq. (65) vs MSSM tree limit!
+    # Compare exact tree-level 3x3 m_h1 vs BLLS Eq. (65) upper bound vs MSSM tree limit!
     decoupling_curve = []
     tb_d = mp.mpf("2.0")
     v_ew = mp.mpf("246.21965")
@@ -642,7 +644,7 @@ def main() -> None:
         bm = eval_benchmark("dec", q_psi, g1_51, lam_v, tb_d, vS_v, Alam_v,
                             mp.mpf("1000"), mp.mpf("1000"), mp.mpf("1000"), mp.mpf("1000"), mp.mpf("1000"),
                             mp.mpf("0"), mp.mpf("2500"), mp.mpf("400"), mp.mpf("800"))
-        # Pure tree-level naive BLLS:
+        # Pure tree-level BLLS Eq. (65) Rayleigh-quotient upper bound:
         mh_blls_tree = mp.sqrt(
             mZ_e ** 2 * c2b_d ** 2
             + mp.mpf("0.5") * lam_v ** 2 * v_ew ** 2 * s2b_d ** 2
@@ -654,10 +656,10 @@ def main() -> None:
             "mZp_GeV": bm["gauge_sector"]["mZp_GeV"],
             "lambda_S": f"{float(lam_v):.6f}",
             "mh1_exact_3x3_tree_GeV": bm["higgs_sector_GeV"]["tree_cp_even"][0],
-            "mh_naive_BLLS_tree_GeV": f"{float(mh_blls_tree):.6f}",
+            "mh_BLLS_upper_bound_tree_GeV": f"{float(mh_blls_tree):.6f}",
             "mh_MSSM_tree_GeV": f"{float(mh_mssm_tree):.6f}",
             "excess_over_MSSM_exact_GeV": f"{float(mp.mpf(bm['higgs_sector_GeV']['tree_cp_even'][0]) - mh_mssm_tree):.6f}",
-            "excess_over_MSSM_naive_GeV": f"{float(mh_blls_tree - mh_mssm_tree):.6f}",
+            "bound_gap_above_MSSM_tree_GeV": f"{float(mh_blls_tree - mh_mssm_tree):.6f}",
         })
 
     # Verify tachyon counterexample in U(1)_S when naive MSSM soft mass mQ3=mU3=1000 GeV is used without D-term check!
@@ -668,7 +670,7 @@ def main() -> None:
 
     res = {
         "theorem": "T4",
-        "title": "Exact UMSSM scalar/stop/sfermion/neutralino diagonalization, D-term decoupling cancellation, and verified physical benchmarks",
+        "title": "Exact UMSSM scalar/stop/sfermion/neutralino diagonalization, reproduction of KMN (hep-ph/0510419v2) D-term decoupling cancellation, and verified 2026 physical benchmarks",
         "symbolic_proof": sym,
         "decoupling_curve_psi_mu300_tb2": decoupling_curve,
         "benchmarks": benchmarks,
@@ -688,9 +690,9 @@ def main() -> None:
               f"mh={bm['higgs_sector_GeV']['oneloop_cp_even'][0]} st1={bm['sfermions_GeV']['m_stop1']} "
               f"sb1={bm['sfermions_GeV']['m_sbot1']} stau1={bm['sfermions_GeV']['m_stau1']} "
               f"chi10={bm['ewkinos_GeV']['neutralinos_6'][0]} DEW={bm['fine_tuning']['Delta_EW_max']}")
-    print("  Decoupling curve vS=1TeV -> 20TeV exact vs naive:",
-          decoupling_curve[0]["mh1_exact_3x3_tree_GeV"], "/", decoupling_curve[0]["mh_naive_BLLS_tree_GeV"],
-          "->", decoupling_curve[-1]["mh1_exact_3x3_tree_GeV"], "/", decoupling_curve[-1]["mh_naive_BLLS_tree_GeV"])
+    print("  Decoupling curve vS=1TeV -> 20TeV exact vs BLLS upper bound:",
+          decoupling_curve[0]["mh1_exact_3x3_tree_GeV"], "/", decoupling_curve[0]["mh_BLLS_upper_bound_tree_GeV"],
+          "->", decoupling_curve[-1]["mh1_exact_3x3_tree_GeV"], "/", decoupling_curve[-1]["mh_BLLS_upper_bound_tree_GeV"])
     print("  Tachyon CE (U(1)_S, mQ=1TeV): stop1=", tachyon_ce["sfermions_GeV"]["m_stop1"],
           "stau1=", tachyon_ce["sfermions_GeV"]["m_stau1"])
 

@@ -65,13 +65,13 @@
       "source": "arXiv:hep-ph/0205001v1 (Erler, Langacker, Li, Phys. Rev. D 66, 015002, 2002), p. 9, Table 1"
     },
     {
-      "claim_checked": "Naive tree-level UMSSM Higgs upper bound m_Z^2 c_{2b}^2 + (1/2)lam^2 v^2 s_{2b}^2 + g'^2 v^2 (qHd c_b^2 + qHu s_b^2)^2 vs exact 3x3 diagonalization at v_S=20 TeV, mu=300 GeV, tan(beta)=2",
-      "computed_value": "exact excess over MSSM tree = -3.9889 GeV vs naive BLLS excess = 18.2250 GeV (overstatement = 22.2139 GeV)",
-      "finding": "Singlet-Higgs mixing in the exact 3x3 CP-even matrix cancels the U(1)' D-term boost as O(v^2/v_S^2); at v_S=20 TeV (M_Z'~7.8 TeV) the exact eigenvalue lies below MSSM tree while the naive BLLS/MW bound still claims a large D-term boost.",
-      "flagged": true,
+      "claim_checked": "Consistency of exact 3x3 tree-level m_{h1} with the Rayleigh-quotient upper bound m_Z^2 c_{2b}^2 + (1/2)lam^2 v^2 s_{2b}^2 + g'^2 v^2 (qHd c_b^2 + qHu s_b^2)^2 and singlet-decoupling cancellation at v_S=20 TeV, mu=300 GeV, tan(beta)=2",
+      "computed_value": "exact m_h1 = 50.7239 GeV <= MSSM tree 54.7128 GeV <= BLLS/MW upper bound 72.9378 GeV (gap = 22.2139 GeV)",
+      "finding": "Bound satisfied (no contradiction): BLLS Eq. (65) and MW Eq. (2) are stated as upper bounds (derived via the Rayleigh quotient in BLLS), so a smaller exact eigenvalue is consistent with them. Reproducing King, Moretti & Nevzorov (hep-ph/0510419v2, Sec. 5.1 & Eq. (72)), singlet-Higgs mixing cancels the U(1)' D-term contribution to the light eigenvalue as v_S -> inf, so at v_S=20 TeV (M_Z'~7.82 TeV) the exact eigenvalue lies 22.21 GeV below the valid but non-tight upper bound.",
+      "flagged": false,
       "id": "AUD-08",
-      "relative_ratio": 5.5689,
-      "source": "arXiv:hep-ph/0603247 (Barger, Langacker, Lee, Shaughnessy, PRD 73, 115010, 2006), Eq. (65) & hep-ph/0512019 Eq. (2)"
+      "relative_ratio": 0.69544,
+      "source": "arXiv:hep-ph/0603247 (Barger et al., PRD 73, 115010, 2006), Eq. (65); hep-ph/0512019v1 Eq. (2); hep-ph/0510419v2 (King, Moretti, Nevzorov) Sec. 5.1 & Eq. (72)"
     },
     {
       "claim_checked": "Quoted Z'_SSM production cross-section increase at M_Z' = 6 TeV going from sqrt(s) = 13 to 13.6 TeV",
@@ -113,8 +113,8 @@
     },
     {
       "authors": "S. F. King, S. Moretti, R. Nevzorov",
-      "ref": "arXiv:hep-ph/0510419",
-      "role": "E6SSM (three 27's + H_u', H_d', U(1)_N)",
+      "ref": "arXiv:hep-ph/0510419v2",
+      "role": "E6SSM (three 27's + H_u', H_d', U(1)_N); Sec. 5.1 Eqs. (68)-(72) singlet-mixing decoupling & D-term cancellation",
       "year": 2005
     },
     {
@@ -179,6 +179,6 @@
     }
   ],
   "n_checked_by_calculation": 10,
-  "n_flagged": 7,
+  "n_flagged": 6,
   "n_manual_reading_only": 14
 }

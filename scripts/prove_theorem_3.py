@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Theorem 3: Naturalness-Collider-Perturbativity Tension Theorem for minimal
 single-singlet gauged U(1)' solutions to the MSSM mu problem under Dec 2026
-LHC Run 3+2 dilepton bounds (CMS 2612.24851, ATLAS 2607.28334):
+LHC Run 3+2 SM-only-decay dilepton bounds (CMS 2612.24851, ATLAS 2607.28334):
   - Exact |mu_eff| and Delta_EW^mu lower bounds and naturalness ceiling on lambda_S
-  - Exact universal D-term sum rule: delta_D m_Hu^2 + delta_D m_Hd^2 = -M_Z'^2 / 2
-  - Exact irreducible D-term fine-tuning floor (charge-ratio optimal bound!)
+    (assuming SM-only Z' decays; open N^c, sparticle, or exotic channels lower B(ll) and relax bounds)
+  - Exact universal D-term sum rule: delta_D m_Hu^2 + delta_D m_Hd^2 = -M_{Z',S}^2 / 2
+  - Exact D-term fine-tuning floor at fixed M_{Z',S} (charge-ratio optimal bound!)
   - Exact sfermion D-term sum rules and tachyon-prevention soft-mass floors
   - Exact coupled 1-loop RG Landau-pole ceiling on lambda_S(M_Z) vs tan(beta)
 
@@ -337,12 +338,13 @@ def main() -> None:
 
     res = {
         "theorem": "T3",
-        "title": "Naturalness-collider-perturbativity tension theorem under Dec 2026 LHC Run 3+2 Z' bounds",
+        "title": "Naturalness-collider-perturbativity tension theorem under Dec 2026 LHC Run 3+2 SM-only-decay Z' bounds",
         "inputs": {
             "mZ_GeV": arb_str(mZ, 10),
             "v_GeV": arb_str(v, 10),
             "g1_mz": arb_str(g1_mz, 12),
             "g1_5p1TeV_mssm_1loop": arb_str(g1_51, 12),
+            "decay_assumption": "SM-only Z' decays (zero BR to nu_R, higgsinos/gauginos, sfermions, or exotics); open non-SM channels lower B(ll) and relax M_Z', v_S, D-term, and tachyon bounds while raising lambda_S^max.",
         },
         "dterm_sum_rules": dterm_proof,
         "e6_tension_table": tension_table,

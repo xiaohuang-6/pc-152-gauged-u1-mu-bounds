@@ -93,6 +93,7 @@
     },
     "note": "Minimal leptophobic + 5+5bar (q=s/3, u=2s/3, d=-s/3, hu=-s, hd=0, Dp=-3s, Lp=-2s) CANNOT cancel both A_{YQQ}=0 and Tr(Y Q')=0 without (Dm,Lm)=(-11s,16s), which explodes b' to 465 s^2 and collapses the GUT-normalized Landau pole to 302 GeV! Even shrinking g'|s|<=0.0717 leaves Delta_EW^(D')(Hu) = M_Z'^2/m_Z^2 = 3128 at M_Z'=5.1 TeV.",
     "zero_kinetic_mixing_branch_Dm_minus11s_Lm_16s": {
+      "Delta_EW_Dprime_Hu_5p1TeV": "3127.987228",
       "Landau_pole_GeV_at_g1_mz": "301.5567862",
       "b_prime_psi_norm": "310.000000000",
       "b_prime_unit_s": "465",
@@ -103,7 +104,6 @@
         "7*s"
       ],
       "gp_abs_s_max_GUT": "0.07170830051",
-      "irreducible_Delta_EW_Dprime_Hu_5p1TeV": "3127.987228",
       "lambda_S_max_Delta30_GUT_safe": "0.007022594171",
       "vS_min_GeV_at_5p1TeV_GUT_safe": "71121.47357"
     }

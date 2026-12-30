@@ -7,7 +7,7 @@ single-singlet gauged U(1)' naturalness-collider tension:
       exact 9x9 neutralino spectrum, and a 2026-updated viable Model I point.
   (B) Non-SU(5) leptophobic U(1)' (l=e=0, s!=0):
       exact 1-loop RG-induced hypercharge kinetic mixing chi(mu) from
-      Tr(Y Q') != 0, induced dilepton couplings (c_u, c_d), and irreducible
+      Tr(Y Q') != 0, induced dilepton couplings (c_u, c_d), and fixed-M_{Z',S}
       dilepton floor even when tree-level chi(Lambda_UV) = 0.
 
 Refuses -O / PYTHONOPTIMIZE with exit code 2.
@@ -256,7 +256,7 @@ def analyze_leptophobic_rg_kinetic_mixing() -> dict:
     #   Total = 55/2 = 27.5 (in units of s^2!)
     b_p_unit = 3 * (6 * q ** 2 + 3 * u ** 2 + 3 * d ** 2) + 2 * hu ** 2 + s ** 2 + 6 * (Dp / 2) ** 2 + 4 * (Lp / 2) ** 2
     assert b_p_unit == sp.Rational(55, 2)  # 27.5!
-    # Also compute the exact quadratic-anomaly-free branch (A_{YQQ} = 0 => 3*Dm + 2*Lm = -s):
+    # Also compute the exact A_{YQQ} = 0 branch (3*Dm + 2*Lm = -s):
     # (i) Minimum-norm exotic charges: Dm = Lm = -s/5 => Tr(Y Q') = -27/5 * s, b' = 138/5 * s^2 = 27.6 * s^2
     # (ii) Simultaneous A_{YQQ}=0 AND Tr(Y Q')=0: UNIQUE solution Dm = -11*s, Lm = +16*s
     #      => (D, Dbar, L, Lbar) = (+4s, -7s, -9s, +7s), b' = 465 * s^2!
@@ -275,7 +275,7 @@ def analyze_leptophobic_rg_kinetic_mixing() -> dict:
     tr_YQ_min_ayqq = sp.Rational(-1, 5) + sp.Rational(-1, 5) - 5
     assert tr_YQ_min_ayqq == sp.Rational(-27, 5)
 
-    # Evaluate exact kinetic mixing on the minimal anomaly-free (A_{YQQ}=0, Dm=Lm=-s/5) branch:
+    # Evaluate exact kinetic mixing on the minimal-norm A_{YQQ}=0 (Dm=Lm=-s/5) branch:
     gY_mz = (arb(4) * arb.pi() / (arb("127.930") * (arb(1) - arb("0.23122")))).sqrt()
     g1_mz = (arb(5) / arb(3)).sqrt() * gY_mz
     s_norm = (arb(2) / arb(3)).sqrt()
@@ -343,7 +343,7 @@ def analyze_leptophobic_rg_kinetic_mixing() -> dict:
             "gp_abs_s_max_GUT": arb_str(gp_s_max_gut, 10),
             "vS_min_GeV_at_5p1TeV_GUT_safe": arb_str(vS_min_gut_51, 10),
             "lambda_S_max_Delta30_GUT_safe": arb_str(lam_max_30_both, 10),
-            "irreducible_Delta_EW_Dprime_Hu_5p1TeV": arb_str(dew_D_lep_51, 10),
+            "Delta_EW_Dprime_Hu_5p1TeV": arb_str(dew_D_lep_51, 10),
         },
         "at_psi_norm_s_eq_sqrt2_over_3": {
             "s_norm": arb_str(s_norm, 12),

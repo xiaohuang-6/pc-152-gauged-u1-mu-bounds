@@ -13,7 +13,7 @@
     {
       "claim_checked": "Benchmark Z' mass scale and implied D-term fine-tuning multiplier",
       "computed_value": "M_Z' ratio = 5.10x; D-term tuning multiplier (M_new/M_old)^2 = 26.01x",
-      "finding": "LHC Run 2+3 dilepton bounds push M_Z' from the 2008 1 TeV benchmark to >= 5.1 TeV (5.1x higher mass, 26.0x larger irreducible D-term shift delta_D m_Hu^2 + delta_D m_Hd^2 = -M_Z'^2/2).",
+      "finding": "LHC Run 2+3 dilepton bounds (assuming SM-only Z' decays) push M_Z' from the 2008 1 TeV benchmark to >= 5.1 TeV (5.1x higher mass, 26.0x larger fixed-M_Z' D-term sum delta_D m_Hu^2 + delta_D m_Hd^2 = -M_Z'^2/2).",
       "flagged": true,
       "id": "AUD-02",
       "relative_ratio": 26.01,

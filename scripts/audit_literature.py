@@ -62,7 +62,7 @@ def main() -> None:
         "computed_value": f"M_Z' ratio = {mzp_new/mzp_old:.2f}x; D-term tuning multiplier (M_new/M_old)^2 = {dterm_ratio:.2f}x",
         "relative_ratio": round(dterm_ratio, 4),
         "flagged": bool(mzp_new / mzp_old > 2.0),
-        "finding": "LHC Run 2+3 dilepton bounds push M_Z' from the 2008 1 TeV benchmark to >= 5.1 TeV (5.1x higher mass, 26.0x larger irreducible D-term shift delta_D m_Hu^2 + delta_D m_Hd^2 = -M_Z'^2/2).",
+        "finding": "LHC Run 2+3 dilepton bounds (assuming SM-only Z' decays) push M_Z' from the 2008 1 TeV benchmark to >= 5.1 TeV (5.1x higher mass, 26.0x larger fixed-M_Z' D-term sum delta_D m_Hu^2 + delta_D m_Hd^2 = -M_Z'^2/2).",
     })
 
     # AUD-03: CMS 2612.24851v1 Table 1 first-principles LO NWA verification (all 5 E6 models)

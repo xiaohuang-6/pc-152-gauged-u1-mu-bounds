@@ -159,6 +159,7 @@
     }
   },
   "inputs": {
+    "decay_assumption": "SM-only Z' decays (zero BR to nu_R, higgsinos/gauginos, sfermions, or exotics); open non-SM channels lower B(ll) and relax M_Z', v_S, D-term, and tachyon bounds while raising lambda_S^max.",
     "g1_5p1TeV_mssm_1loop": "0.478940842769",
     "g1_mz": "0.461468507788",
     "mZ_GeV": "91.18800000",
@@ -231,5 +232,5 @@
     }
   },
   "theorem": "T3",
-  "title": "Naturalness-collider-perturbativity tension theorem under Dec 2026 LHC Run 3+2 Z' bounds"
+  "title": "Naturalness-collider-perturbativity tension theorem under Dec 2026 LHC Run 3+2 SM-only-decay Z' bounds"
 }
